@@ -172,7 +172,7 @@ outputs were reviewed and approved by the authors.
 If you use this code or data, please cite the paper (see [CITATION.cff](CITATION.cff)):
 
 ```bibtex
-@misc{<KEY>,
+@misc{aloraini2026socagent,
   title  = {LLM-Based Multi-Agent Assistant for Security Operations Center Analysts: Alert Triage, Enrichment, and Investigation with Provable Escalate-Only Safeguards},
   author = {Aloraini, Aeshah and Alyahya, Wurud and Alsuhibany, Suliman A.},
   note   = {Manuscript under review}

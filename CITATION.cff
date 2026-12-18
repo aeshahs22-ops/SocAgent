@@ -10,7 +10,7 @@ authors:
     family-names: Alyahya
   - given-names: Suliman A.
     family-names: Alsuhibany
-repository-code: "<REPOSITORY URL>"
+repository-code: "https://github.com/aeshahs22-ops/SocAgent"
 preferred-citation:
   type: unpublished
   title: "LLM-Based Multi-Agent Assistant for Security Operations Center Analysts: Alert Triage, Enrichment, and Investigation with Provable Escalate-Only Safeguards"
