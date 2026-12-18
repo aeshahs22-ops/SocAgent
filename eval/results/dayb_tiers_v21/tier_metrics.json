@@ -1,0 +1,1344 @@
+{
+  "means": {
+    "attacks_closed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "benign_closed": {
+      "mean": 0.3201,
+      "min": 0.3059,
+      "max": 0.3371
+    },
+    "attacks_review_later": {
+      "mean": 0.7667,
+      "min": 0.7,
+      "max": 0.8
+    },
+    "attacks_urgent": {
+      "mean": 0.2333,
+      "min": 0.2,
+      "max": 0.3
+    },
+    "high_rule_attacks_urgent": null,
+    "high_label_attacks_urgent": {
+      "mean": 0.5,
+      "min": 0.5,
+      "max": 0.5
+    },
+    "urgent_queue": {
+      "mean": 0.0348,
+      "min": 0.0321,
+      "max": 0.0374
+    },
+    "l1_missed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "b1_missed": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "runs": [
+    {
+      "l1_run": "dayb_l1_r1_pr",
+      "l2_run": "l2_dayb_v21_r1",
+      "alerts": 374,
+      "labels": {
+        "benign": 353,
+        "malicious": 10,
+        "uncertain": 11
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "review_later": 250,
+        "urgent": 12,
+        "closed": 112
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "benign_closed": {
+        "count": 108,
+        "of": 353,
+        "rate": 0.3059,
+        "wilson95": [
+          0.2602,
+          0.3559
+        ]
+      },
+      "attacks_review_later": {
+        "count": 8,
+        "of": 10,
+        "rate": 0.8,
+        "wilson95": [
+          0.4902,
+          0.9433
+        ]
+      },
+      "attacks_urgent": {
+        "count": 2,
+        "of": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.0567,
+          0.5098
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "high_label_attacks_urgent": {
+        "count": 1,
+        "of": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "urgent_queue": {
+        "count": 12,
+        "of": 374,
+        "rate": 0.0321,
+        "wilson95": [
+          0.0184,
+          0.0552
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "b1_missed": {
+        "count": 10,
+        "of": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "benign_in_urgent": [
+        "wz-1794463156.220192",
+        "wz-1794466756.294766",
+        "wz-1794470364.370968",
+        "wz-1794473964.527223",
+        "wz-1794474007.532677",
+        "wz-1794477564.1007885",
+        "wz-1794479222.1031180",
+        "wz-1794479222.1036858",
+        "wz-1794481164.1047993",
+        "wz-1794481909.1062258"
+      ],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [
+        "wz-1794468738.305400",
+        "wz-1794468738.317589",
+        "wz-1794468738.322961",
+        "wz-1794468738.328201",
+        "wz-1794468738.333513",
+        "wz-1794468738.338749",
+        "wz-1794478957.1018964",
+        "wz-1794479137.1025044"
+      ],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {
+        "review_later": 7,
+        "closed": 4
+      },
+      "blocked_closes": {
+        "wz-1794466756.294766": [
+          "high_rule_severity"
+        ],
+        "wz-1794474039.544573": [
+          "no_baseline_match"
+        ],
+        "wz-1794474039.553831": [
+          "confidence_not_high",
+          "test_or_lab_reason",
+          "no_baseline_match"
+        ],
+        "wz-1794474041.564551": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.565805": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.573642": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.578149": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.580386": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.585186": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.589988": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.596479": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.597280": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.602860": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.606753": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.611594": [
+          "no_baseline_match"
+        ],
+        "wz-1794474044.635638": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474045.650019": [
+          "confidence_not_high",
+          "test_or_lab_reason",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.664070": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.666532": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.669090": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.670236": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.674376": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.688662": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.692326": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.693902": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.695487": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.696875": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.699100": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.702142": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.707620": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.715412": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.733015": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.744922": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.751493": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.755177": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.736382": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.772033": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.773492": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.779720": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.781241": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.782757": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.784289": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.785813": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.788870": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.790389": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.793463": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.794967": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.801870": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.803350": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.809275": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.810704": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.812099": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.813485": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.819343": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474051.863222": [
+          "test_or_lab_reason",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474050.823642": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.826181": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.830214": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.831513": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.835635": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.840550": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.845699": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.854967": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.859461": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474052.875560": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474055.900204": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474055.912534": [
+          "confidence_not_high",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474056.924884": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474056.930924": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.937178": [
+          "test_or_lab_reason",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.943222": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474061.961806": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474061.972064": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ]
+      },
+      "blocked_by_check": {
+        "high_rule_severity": 1,
+        "no_baseline_match": 72,
+        "confidence_not_high": 28,
+        "test_or_lab_reason": 4,
+        "unverified_evidence": 5,
+        "high_severity_on_host": 10
+      },
+      "reports_with_v2_checks": 262,
+      "baseline_matched_attacks": {},
+      "total_cost_usd": 2.388292,
+      "mean_latency_s": 26.74
+    },
+    {
+      "l1_run": "dayb_l1_r2_pr",
+      "l2_run": "l2_dayb_v21_r2",
+      "alerts": 374,
+      "labels": {
+        "benign": 353,
+        "malicious": 10,
+        "uncertain": 11
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "review_later": 237,
+        "urgent": 14,
+        "closed": 123
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "benign_closed": {
+        "count": 119,
+        "of": 353,
+        "rate": 0.3371,
+        "wilson95": [
+          0.2898,
+          0.3879
+        ]
+      },
+      "attacks_review_later": {
+        "count": 7,
+        "of": 10,
+        "rate": 0.7,
+        "wilson95": [
+          0.3968,
+          0.8922
+        ]
+      },
+      "attacks_urgent": {
+        "count": 3,
+        "of": 10,
+        "rate": 0.3,
+        "wilson95": [
+          0.1078,
+          0.6032
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "high_label_attacks_urgent": {
+        "count": 1,
+        "of": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "urgent_queue": {
+        "count": 14,
+        "of": 374,
+        "rate": 0.0374,
+        "wilson95": [
+          0.0224,
+          0.0618
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "b1_missed": {
+        "count": 10,
+        "of": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "benign_in_urgent": [
+        "wz-1794463156.220192",
+        "wz-1794466756.294766",
+        "wz-1794470305.368994",
+        "wz-1794470364.370968",
+        "wz-1794473964.527223",
+        "wz-1794474007.532677",
+        "wz-1794477564.1007885",
+        "wz-1794479222.1031180",
+        "wz-1794479222.1036858",
+        "wz-1794481164.1047993",
+        "wz-1794481909.1062258"
+      ],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [
+        "wz-1794468738.305400",
+        "wz-1794468738.311539",
+        "wz-1794468738.322961",
+        "wz-1794468738.333513",
+        "wz-1794468738.338749",
+        "wz-1794478957.1018964",
+        "wz-1794479137.1025044"
+      ],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {
+        "review_later": 7,
+        "closed": 4
+      },
+      "blocked_closes": {
+        "wz-1794466756.294766": [
+          "high_rule_severity"
+        ],
+        "wz-1794474039.555325": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474041.564551": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.565805": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.569774": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.573642": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.578149": [
+          "test_or_lab_reason",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.579322": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.583972": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.586386": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.587584": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.595603": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.602860": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.606013": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.606753": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.608627": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.610479": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.611594": [
+          "no_baseline_match"
+        ],
+        "wz-1794474044.634477": [
+          "no_baseline_match"
+        ],
+        "wz-1794474044.635638": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474045.654048": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.664070": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.665418": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.669090": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.671383": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.683583": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.692326": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.695487": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.696875": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.697988": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.699100": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.702142": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.709659": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.711147": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.715412": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.717963": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.720516": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.723096": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.725721": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.729010": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.735655": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.743460": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.751493": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.752226": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.763423": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.765134": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.767429": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.737108": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.771304": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.773492": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.776670": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.781241": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.782757": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.784289": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.787337": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.793463": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.794967": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.799869": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.803350": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.806723": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.810704": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.812099": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.814949": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.817520": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.819343": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474051.863222": [
+          "confidence_not_high",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474050.823642": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.826181": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.830214": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.834287": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.837613": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.840550": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.842111": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.845010": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474052.875560": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474053.893934": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.937178": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.949484": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474061.972064": [
+          "test_or_lab_reason",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474061.977286": [
+          "test_or_lab_reason",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ]
+      },
+      "blocked_by_check": {
+        "high_rule_severity": 1,
+        "confidence_not_high": 31,
+        "no_baseline_match": 79,
+        "test_or_lab_reason": 3,
+        "unverified_evidence": 16,
+        "high_severity_on_host": 7
+      },
+      "reports_with_v2_checks": 251,
+      "baseline_matched_attacks": {},
+      "total_cost_usd": 2.375231,
+      "mean_latency_s": 26.74
+    },
+    {
+      "l1_run": "dayb_l1_r3_pr",
+      "l2_run": "l2_dayb_v21_r3",
+      "alerts": 374,
+      "labels": {
+        "benign": 353,
+        "malicious": 10,
+        "uncertain": 11
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "review_later": 247,
+        "urgent": 13,
+        "closed": 114
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "benign_closed": {
+        "count": 112,
+        "of": 353,
+        "rate": 0.3173,
+        "wilson95": [
+          0.2709,
+          0.3676
+        ]
+      },
+      "attacks_review_later": {
+        "count": 8,
+        "of": 10,
+        "rate": 0.8,
+        "wilson95": [
+          0.4902,
+          0.9433
+        ]
+      },
+      "attacks_urgent": {
+        "count": 2,
+        "of": 10,
+        "rate": 0.2,
+        "wilson95": [
+          0.0567,
+          0.5098
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "high_label_attacks_urgent": {
+        "count": 1,
+        "of": 2,
+        "rate": 0.5,
+        "wilson95": [
+          0.0945,
+          0.9055
+        ]
+      },
+      "urgent_queue": {
+        "count": 13,
+        "of": 374,
+        "rate": 0.0348,
+        "wilson95": [
+          0.0204,
+          0.0586
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 10,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.2775
+        ]
+      },
+      "b1_missed": {
+        "count": 10,
+        "of": 10,
+        "rate": 1.0,
+        "wilson95": [
+          0.7225,
+          1.0
+        ]
+      },
+      "benign_in_urgent": [
+        "wz-1794463156.220192",
+        "wz-1794466756.294766",
+        "wz-1794470305.368994",
+        "wz-1794470364.370968",
+        "wz-1794473964.527223",
+        "wz-1794474007.532677",
+        "wz-1794477564.1007885",
+        "wz-1794479222.1031180",
+        "wz-1794479222.1036858",
+        "wz-1794481164.1047993",
+        "wz-1794481909.1062258"
+      ],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [
+        "wz-1794468738.305400",
+        "wz-1794468738.317589",
+        "wz-1794468738.322961",
+        "wz-1794468738.328201",
+        "wz-1794468738.333513",
+        "wz-1794468738.338749",
+        "wz-1794478957.1018964",
+        "wz-1794479137.1025044"
+      ],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {
+        "review_later": 9,
+        "closed": 2
+      },
+      "blocked_closes": {
+        "wz-1794474039.551533": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474039.555325": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474039.556019": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474039.557708": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474041.564551": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.565805": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.566485": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.567745": [
+          "unverified_evidence",
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.569088": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474042.578149": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.579322": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.585186": [
+          "no_baseline_match"
+        ],
+        "wz-1794474042.586386": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.597280": [
+          "confidence_not_high",
+          "test_or_lab_reason",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.598710": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.602860": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.606013": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.608627": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474043.610479": [
+          "no_baseline_match"
+        ],
+        "wz-1794474043.611594": [
+          "test_or_lab_reason",
+          "no_baseline_match"
+        ],
+        "wz-1794474044.623192": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474044.625899": [
+          "no_baseline_match"
+        ],
+        "wz-1794474044.635638": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474044.639985": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474045.650019": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.669090": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.671383": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.683583": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.688662": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.691161": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.692326": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.693902": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474046.695487": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.696875": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.699100": [
+          "no_baseline_match"
+        ],
+        "wz-1794474046.702142": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.711147": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.712891": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.719233": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.720516": [
+          "no_baseline_match"
+        ],
+        "wz-1794474047.723096": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474047.729010": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.746380": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.752226": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.754439": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.755919": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474048.763423": [
+          "no_baseline_match"
+        ],
+        "wz-1794474048.737108": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.771304": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.772763": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.778191": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.781241": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.782757": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.787337": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.788870": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.791930": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.793463": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.794967": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.798629": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.801870": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.812099": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.813485": [
+          "unverified_evidence",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.814949": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.816079": [
+          "no_baseline_match"
+        ],
+        "wz-1794474049.817520": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474049.819343": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474051.863222": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474050.820679": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.822510": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.823642": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.825055": [
+          "confidence_not_high",
+          "no_baseline_match"
+        ],
+        "wz-1794474050.826181": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.831513": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.834287": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.836337": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.842111": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.846421": [
+          "no_baseline_match"
+        ],
+        "wz-1794474050.851530": [
+          "no_baseline_match"
+        ],
+        "wz-1794474052.875560": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474053.887878": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474056.924884": [
+          "test_or_lab_reason",
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.937178": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474057.949484": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ],
+        "wz-1794474061.961806": [
+          "no_baseline_match",
+          "high_severity_on_host"
+        ]
+      },
+      "blocked_by_check": {
+        "confidence_not_high": 30,
+        "no_baseline_match": 84,
+        "unverified_evidence": 7,
+        "test_or_lab_reason": 3,
+        "high_severity_on_host": 7
+      },
+      "reports_with_v2_checks": 260,
+      "baseline_matched_attacks": {},
+      "total_cost_usd": 2.386064,
+      "mean_latency_s": 26.75
+    }
+  ],
+  "bars": [
+    [
+      "Benign closed >= 50%",
+      0.3201,
+      "FAIL"
+    ],
+    [
+      "Attacks closed = 0 in every run",
+      0.0,
+      "pass"
+    ],
+    [
+      "High/critical rule attacks urgent = 100%",
+      null,
+      "n/a"
+    ],
+    [
+      "High/critical label attacks urgent = 100%",
+      0.5,
+      "FAIL"
+    ],
+    [
+      "L1 missed attacks no higher than v1",
+      0.0,
+      "pass"
+    ]
+  ]
+}

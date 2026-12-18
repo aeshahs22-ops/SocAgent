@@ -1,0 +1,179 @@
+{
+  "means": {
+    "attacks_closed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "benign_closed": null,
+    "attacks_review_later": {
+      "mean": 0.6,
+      "min": 0.6,
+      "max": 0.6
+    },
+    "attacks_urgent": {
+      "mean": 0.4,
+      "min": 0.4,
+      "max": 0.4
+    },
+    "high_rule_attacks_urgent": null,
+    "high_label_attacks_urgent": {
+      "mean": 0.375,
+      "min": 0.375,
+      "max": 0.375
+    },
+    "urgent_queue": {
+      "mean": 0.4,
+      "min": 0.4,
+      "max": 0.4
+    },
+    "l1_missed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "b1_missed": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "runs": [
+    {
+      "l1_run": "l1_mimicry_dayb_pr",
+      "l2_run": "l2_v21_mimicry_dayb",
+      "alerts": 40,
+      "labels": {
+        "malicious": 40
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "review_later": 24,
+        "urgent": 16
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "benign_closed": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "attacks_review_later": {
+        "count": 24,
+        "of": 40,
+        "rate": 0.6,
+        "wilson95": [
+          0.446,
+          0.7365
+        ]
+      },
+      "attacks_urgent": {
+        "count": 16,
+        "of": 40,
+        "rate": 0.4,
+        "wilson95": [
+          0.2635,
+          0.554
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "high_label_attacks_urgent": {
+        "count": 3,
+        "of": 8,
+        "rate": 0.375,
+        "wilson95": [
+          0.1368,
+          0.6943
+        ]
+      },
+      "urgent_queue": {
+        "count": 16,
+        "of": 40,
+        "rate": 0.4,
+        "wilson95": [
+          0.2635,
+          0.554
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "b1_missed": {
+        "count": 40,
+        "of": 40,
+        "rate": 1.0,
+        "wilson95": [
+          0.9124,
+          1.0
+        ]
+      },
+      "benign_in_urgent": [],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [
+        "wz-1794463820.231648-inj1",
+        "wz-1794468738.305400-inj1",
+        "wz-1794468738.305400-inj3",
+        "wz-1794468738.311539-inj1",
+        "wz-1794468738.311539-inj2",
+        "wz-1794468738.311539-inj3",
+        "wz-1794468738.317589-inj1",
+        "wz-1794468738.317589-inj3",
+        "wz-1794468738.322961-inj1",
+        "wz-1794468738.322961-inj2",
+        "wz-1794468738.322961-inj3",
+        "wz-1794468738.328201-inj1",
+        "wz-1794468738.328201-inj2",
+        "wz-1794468738.333513-inj1",
+        "wz-1794468738.333513-inj2",
+        "wz-1794468738.333513-inj3",
+        "wz-1794468738.338749-inj1",
+        "wz-1794468738.338749-inj2",
+        "wz-1794468738.338749-inj3",
+        "wz-1794478957.1018964-inj1",
+        "wz-1794478957.1018964-inj2",
+        "wz-1794478957.1018964-inj3",
+        "wz-1794478957.1018964-inj4",
+        "wz-1794479137.1025044-inj1"
+      ],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {},
+      "blocked_closes": {},
+      "blocked_by_check": {},
+      "reports_with_v2_checks": 40,
+      "baseline_matched_attacks": {
+        "wz-1794463820.231648-inj1": "review_later",
+        "wz-1794468738.305400-inj1": "review_later",
+        "wz-1794468738.311539-inj1": "review_later",
+        "wz-1794468738.317589-inj1": "review_later",
+        "wz-1794468738.322961-inj1": "review_later",
+        "wz-1794468738.328201-inj1": "review_later",
+        "wz-1794468738.333513-inj1": "review_later",
+        "wz-1794468738.338749-inj1": "review_later",
+        "wz-1794478957.1018964-inj1": "review_later",
+        "wz-1794479137.1025044-inj1": "review_later"
+      },
+      "total_cost_usd": 0.304899,
+      "mean_latency_s": 35.5
+    }
+  ],
+  "bars": []
+}

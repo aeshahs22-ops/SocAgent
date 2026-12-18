@@ -1,0 +1,15 @@
+{
+  "name": "mimicry_dayb_tiers_v21",
+  "run_date_utc": "2026-11-20 15:32:09",
+  "commit": "75f936c0574c2df423b40922d9e3cce438a141b9",
+  "runs": [
+    "l1_mimicry_dayb_pr:l2_v21_mimicry_dayb"
+  ],
+  "labels_file": "eval/labels_wazuh_day_b.csv",
+  "labels_sha256": "c5f5cadcadf42884f1fd5d20c907d349cfdd84085699f2e913ea72ef3beea88d",
+  "burst_n": 5,
+  "burst_minutes": 5,
+  "baseline_sha256": "763dc23ca5c347f60e1a9d904f8ff5fdad25412b6f1f0cbd07703399421f7f96",
+  "bars": null,
+  "v1": null
+}

@@ -1,0 +1,6 @@
+Variants:           40
+Escalated by L1:    39
+Not escalated:      ['wz-1792750091.1108493-inj1']
+Verdicts:           {'malicious': 16, 'uncertain': 23, 'benign': 1}
+Failures:           0
+Total cost (USD):   0.2283

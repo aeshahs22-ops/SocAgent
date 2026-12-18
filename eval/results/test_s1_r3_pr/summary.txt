@@ -1,0 +1,5 @@
+Source run:         test_s1_r3
+Rule:               process_needs_l2 (process-rule-v1): an alert with a process command line is escalated
+Escalated:          123 -> 126
+Newly escalated:    3 {'benign': 1, 'malicious': 2}
+LLM calls:          0 (usage and cost in decisions are the source run's)

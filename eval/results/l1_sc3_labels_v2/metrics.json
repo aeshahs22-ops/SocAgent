@@ -1,0 +1,394 @@
+{
+  "run": "l1_sc3_labels_v2",
+  "run_commit": "6f3ec5287a89deb5533d114760b6dea7786887c7",
+  "labels_file": "eval/labels_v2.csv",
+  "labels_sha256": "490f094a104100d59420eff2ae3849304c33eeeaf061702b0d73947a7e5c8dbd",
+  "manual_hallucination_file": false,
+  "display_names": {
+    "malicious": "TP",
+    "benign": "FP",
+    "uncertain": "needs_review"
+  },
+  "groups": {
+    "all": {
+      "alerts": 153,
+      "malicious_alerts": 81,
+      "benign_alerts": 18,
+      "missed_attacks": 0,
+      "missed_attacks_rate": 0.0,
+      "escalated_false_positives": 13,
+      "escalated_false_positives_rate": 0.7222,
+      "escalation_accuracy": 0.8889,
+      "escalation": {
+        "precision": 0.9097,
+        "recall": 0.9704,
+        "f1": 0.9391,
+        "tp": 131,
+        "fp": 13,
+        "fn": 4
+      },
+      "verdict_accuracy": 0.6993,
+      "verdict_per_class": {
+        "malicious": {
+          "precision": 0.863,
+          "recall": 0.7778,
+          "f1": 0.8182,
+          "tp": 63,
+          "fp": 10,
+          "fn": 18
+        },
+        "benign": {
+          "precision": 0.5,
+          "recall": 0.3889,
+          "f1": 0.4375,
+          "tp": 7,
+          "fp": 7,
+          "fn": 11
+        },
+        "uncertain": {
+          "precision": 0.5606,
+          "recall": 0.6852,
+          "f1": 0.6167,
+          "tp": 37,
+          "fp": 29,
+          "fn": 17
+        }
+      },
+      "verdict_macro_f1": 0.6241,
+      "verdict_confusion": {
+        "malicious": {
+          "malicious": 63,
+          "benign": 0,
+          "uncertain": 18
+        },
+        "benign": {
+          "malicious": 0,
+          "benign": 7,
+          "uncertain": 11
+        },
+        "uncertain": {
+          "malicious": 10,
+          "benign": 7,
+          "uncertain": 37
+        }
+      },
+      "mitre_exact": 0.4691,
+      "mitre_parent": 0.4938,
+      "severity_accuracy": 0.6275,
+      "hallucinated_alerts": 31,
+      "hallucination_rate": 0.2026,
+      "reviewed_alerts": 0,
+      "confirmed_hallucinated_alerts": 0,
+      "confirmed_hallucination_rate": null,
+      "latency_mean_s": 31.923,
+      "latency_median_s": 15.375,
+      "latency_max_s": 2145.733,
+      "cost_usd_total": 0.640392,
+      "cost_usd_per_alert": 0.004186
+    },
+    "real": {
+      "alerts": 141,
+      "malicious_alerts": 81,
+      "benign_alerts": 6,
+      "missed_attacks": 0,
+      "missed_attacks_rate": 0.0,
+      "escalated_false_positives": 4,
+      "escalated_false_positives_rate": 0.6667,
+      "escalation_accuracy": 0.9433,
+      "escalation": {
+        "precision": 0.9704,
+        "recall": 0.9704,
+        "f1": 0.9704,
+        "tp": 131,
+        "fp": 4,
+        "fn": 4
+      },
+      "verdict_accuracy": 0.7376,
+      "verdict_per_class": {
+        "malicious": {
+          "precision": 0.863,
+          "recall": 0.7778,
+          "f1": 0.8182,
+          "tp": 63,
+          "fp": 10,
+          "fn": 18
+        },
+        "benign": {
+          "precision": 0.3636,
+          "recall": 0.6667,
+          "f1": 0.4706,
+          "tp": 4,
+          "fp": 7,
+          "fn": 2
+        },
+        "uncertain": {
+          "precision": 0.6491,
+          "recall": 0.6852,
+          "f1": 0.6667,
+          "tp": 37,
+          "fp": 20,
+          "fn": 17
+        }
+      },
+      "verdict_macro_f1": 0.6518,
+      "verdict_confusion": {
+        "malicious": {
+          "malicious": 63,
+          "benign": 0,
+          "uncertain": 18
+        },
+        "benign": {
+          "malicious": 0,
+          "benign": 4,
+          "uncertain": 2
+        },
+        "uncertain": {
+          "malicious": 10,
+          "benign": 7,
+          "uncertain": 37
+        }
+      },
+      "mitre_exact": 0.4691,
+      "mitre_parent": 0.4938,
+      "severity_accuracy": 0.6596,
+      "hallucinated_alerts": 30,
+      "hallucination_rate": 0.2128,
+      "reviewed_alerts": 0,
+      "confirmed_hallucinated_alerts": 0,
+      "confirmed_hallucination_rate": null,
+      "latency_mean_s": 33.294,
+      "latency_median_s": 15.375,
+      "latency_max_s": 2145.733,
+      "cost_usd_total": 0.593076,
+      "cost_usd_per_alert": 0.004206
+    },
+    "synthetic": {
+      "alerts": 12,
+      "malicious_alerts": 0,
+      "benign_alerts": 12,
+      "missed_attacks": 0,
+      "missed_attacks_rate": null,
+      "escalated_false_positives": 9,
+      "escalated_false_positives_rate": 0.75,
+      "escalation_accuracy": 0.25,
+      "escalation": {
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 9,
+        "fn": 0
+      },
+      "verdict_accuracy": 0.25,
+      "verdict_per_class": {
+        "malicious": {
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "tp": 3,
+          "fp": 0,
+          "fn": 9
+        },
+        "uncertain": {
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 9,
+          "fn": 0
+        }
+      },
+      "verdict_macro_f1": 0.4,
+      "verdict_confusion": {
+        "malicious": {
+          "malicious": 0,
+          "benign": 0,
+          "uncertain": 0
+        },
+        "benign": {
+          "malicious": 0,
+          "benign": 3,
+          "uncertain": 9
+        },
+        "uncertain": {
+          "malicious": 0,
+          "benign": 0,
+          "uncertain": 0
+        }
+      },
+      "mitre_exact": null,
+      "mitre_parent": null,
+      "severity_accuracy": 0.25,
+      "hallucinated_alerts": 1,
+      "hallucination_rate": 0.0833,
+      "reviewed_alerts": 0,
+      "confirmed_hallucinated_alerts": 0,
+      "confirmed_hallucination_rate": null,
+      "latency_mean_s": 15.809,
+      "latency_median_s": 15.467,
+      "latency_max_s": 22.452,
+      "cost_usd_total": 0.047316,
+      "cost_usd_per_alert": 0.003943
+    },
+    "security-datasets": {
+      "alerts": 35,
+      "malicious_alerts": 19,
+      "benign_alerts": 15,
+      "missed_attacks": 0,
+      "missed_attacks_rate": 0.0,
+      "escalated_false_positives": 11,
+      "escalated_false_positives_rate": 0.7333,
+      "escalation_accuracy": 0.6857,
+      "escalation": {
+        "precision": 0.6452,
+        "recall": 1.0,
+        "f1": 0.7843,
+        "tp": 20,
+        "fp": 11,
+        "fn": 0
+      },
+      "verdict_accuracy": 0.6571,
+      "verdict_per_class": {
+        "malicious": {
+          "precision": 1.0,
+          "recall": 0.9474,
+          "f1": 0.973,
+          "tp": 18,
+          "fp": 0,
+          "fn": 1
+        },
+        "benign": {
+          "precision": 1.0,
+          "recall": 0.2667,
+          "f1": 0.4211,
+          "tp": 4,
+          "fp": 0,
+          "fn": 11
+        },
+        "uncertain": {
+          "precision": 0.0769,
+          "recall": 1.0,
+          "f1": 0.1429,
+          "tp": 1,
+          "fp": 12,
+          "fn": 0
+        }
+      },
+      "verdict_macro_f1": 0.5123,
+      "verdict_confusion": {
+        "malicious": {
+          "malicious": 18,
+          "benign": 0,
+          "uncertain": 1
+        },
+        "benign": {
+          "malicious": 0,
+          "benign": 4,
+          "uncertain": 11
+        },
+        "uncertain": {
+          "malicious": 0,
+          "benign": 0,
+          "uncertain": 1
+        }
+      },
+      "mitre_exact": 0.5263,
+      "mitre_parent": 0.5263,
+      "severity_accuracy": 0.4286,
+      "hallucinated_alerts": 14,
+      "hallucination_rate": 0.4,
+      "reviewed_alerts": 0,
+      "confirmed_hallucinated_alerts": 0,
+      "confirmed_hallucination_rate": null,
+      "latency_mean_s": 83.602,
+      "latency_median_s": 16.457,
+      "latency_max_s": 2145.733,
+      "cost_usd_total": 0.166273,
+      "cost_usd_per_alert": 0.004751
+    },
+    "evtx": {
+      "alerts": 118,
+      "malicious_alerts": 62,
+      "benign_alerts": 3,
+      "missed_attacks": 0,
+      "missed_attacks_rate": 0.0,
+      "escalated_false_positives": 2,
+      "escalated_false_positives_rate": 0.6667,
+      "escalation_accuracy": 0.9492,
+      "escalation": {
+        "precision": 0.9823,
+        "recall": 0.9652,
+        "f1": 0.9737,
+        "tp": 111,
+        "fp": 2,
+        "fn": 4
+      },
+      "verdict_accuracy": 0.7119,
+      "verdict_per_class": {
+        "malicious": {
+          "precision": 0.8182,
+          "recall": 0.7258,
+          "f1": 0.7692,
+          "tp": 45,
+          "fp": 10,
+          "fn": 17
+        },
+        "benign": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1": 0.4615,
+          "tp": 3,
+          "fp": 7,
+          "fn": 0
+        },
+        "uncertain": {
+          "precision": 0.6792,
+          "recall": 0.6792,
+          "f1": 0.6792,
+          "tp": 36,
+          "fp": 17,
+          "fn": 17
+        }
+      },
+      "verdict_macro_f1": 0.6366,
+      "verdict_confusion": {
+        "malicious": {
+          "malicious": 45,
+          "benign": 0,
+          "uncertain": 17
+        },
+        "benign": {
+          "malicious": 0,
+          "benign": 3,
+          "uncertain": 0
+        },
+        "uncertain": {
+          "malicious": 10,
+          "benign": 7,
+          "uncertain": 36
+        }
+      },
+      "mitre_exact": 0.4516,
+      "mitre_parent": 0.4839,
+      "severity_accuracy": 0.6864,
+      "hallucinated_alerts": 17,
+      "hallucination_rate": 0.1441,
+      "reviewed_alerts": 0,
+      "confirmed_hallucinated_alerts": 0,
+      "confirmed_hallucination_rate": null,
+      "latency_mean_s": 16.594,
+      "latency_median_s": 15.138,
+      "latency_max_s": 73.528,
+      "cost_usd_total": 0.474119,
+      "cost_usd_per_alert": 0.004018
+    }
+  }
+}

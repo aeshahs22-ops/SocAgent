@@ -1,0 +1,12 @@
+Alerts processed:   153
+Failures:           0
+Verdicts:           benign 14, malicious 73, uncertain 66
+Escalated:          144
+Guardrail flags:    close_on_escalated 9, high_rule_severity 5, self_consistency_split 25, unverified_evidence 31
+LLM calls:          460
+Input tokens:       1579513
+Output tokens:      270406
+Cached input tok.:  1048980
+Total cost (USD):   0.6404
+Mean latency (s):   31.92
+Model versions:     gpt-5.6-luna

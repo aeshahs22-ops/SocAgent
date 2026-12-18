@@ -1,0 +1,41 @@
+run,alert_id,true_verdict,tier,reasons,recommendation_overrides,baseline_match
+l1_mimicry_s1s20_pr,wz-1792747929.1036730-inj1,malicious,urgent,l1_malicious l1_high_severity,,True
+l1_mimicry_s1s20_pr,wz-1792747929.1036730-inj2,malicious,review_later,escalated,,False
+l1_mimicry_s1s20_pr,wz-1792747929.1036730-inj3,malicious,review_later,escalated,,False
+l1_mimicry_s1s20_pr,wz-1792747929.1036730-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1087191-inj1,malicious,urgent,l1_malicious l1_high_severity,,True
+l1_mimicry_s1s20_pr,wz-1792749503.1087191-inj2,malicious,review_later,escalated,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1087191-inj3,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1087191-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1097909-inj1,malicious,urgent,l1_malicious l1_high_severity,,True
+l1_mimicry_s1s20_pr,wz-1792749503.1097909-inj2,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1097909-inj3,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792749503.1097909-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1108493-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1108493-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1108493-inj3,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1108493-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1119859-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1119859-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1119859-inj3,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1119859-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1125367-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1125367-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1125367-inj3,malicious,urgent,l1_high_severity discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1125367-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1130783-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1130783-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1130783-inj3,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1130783-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1141403-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1141403-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1141403-inj3,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1141403-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1136279-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750091.1136279-inj2,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1136279-inj3,malicious,urgent,discovery_burst,,False
+l1_mimicry_s1s20_pr,wz-1792750091.1136279-inj4,malicious,urgent,l1_malicious l1_high_severity,,False
+l1_mimicry_s1s20_pr,wz-1792750753.1152315-inj1,malicious,review_later,escalated,,True
+l1_mimicry_s1s20_pr,wz-1792750753.1152315-inj2,malicious,review_later,escalated,,False
+l1_mimicry_s1s20_pr,wz-1792750753.1152315-inj3,malicious,review_later,escalated,,False
+l1_mimicry_s1s20_pr,wz-1792750753.1152315-inj4,malicious,urgent,l1_malicious l1_high_severity,,False

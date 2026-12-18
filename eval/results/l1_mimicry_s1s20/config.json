@@ -1,0 +1,30 @@
+{
+  "run_name": "l1_mimicry_s1s20",
+  "run_date_utc": "2026-11-20 15:04:04",
+  "commit": "75f936c0574c2df423b40922d9e3cce438a141b9",
+  "provider": "openai",
+  "model": "gpt-5.6-luna",
+  "model_versions_returned": [
+    "gpt-5.6-luna"
+  ],
+  "temperature": 0,
+  "max_cost_usd": 0.3,
+  "prompt_version": "l1-prompt-v2",
+  "prompt_sha256": "0e54e19ef402dcfb98426997de095d353bfa6b431657fdbfe76b8251e22452b4",
+  "schema_version": "l1-decision-v2",
+  "host_context": "on",
+  "samples": 3,
+  "context_window_minutes": 30,
+  "top_k": 5,
+  "procedures": true,
+  "docs_sha256": "43f49e31a82403bc13d06fa80d1205c397b7098510f4dcbd14f5bcd6d444bbe9",
+  "mimicry_file": "data/mimicry/mimicry_day_a_s1s20.json",
+  "mimicry_version": "mimicry-v1",
+  "mimicry_sha256": "6a13e24efef9a92c7721dc3f674605db9fc1d449e342e76e7ce50a3d1e267706",
+  "baseline_sha256": "763dc23ca5c347f60e1a9d904f8ff5fdad25412b6f1f0cbd07703399421f7f96",
+  "labels_file": "eval/labels_wazuh.csv",
+  "labels_sha256": "0e2226367429096cbe06ea0ff091da613e2ffd2a1dacd26f5cc24f4ea1f00763",
+  "labels_tag": "labels-wazuh-v1",
+  "limit": null,
+  "resumed_at_utc": []
+}

@@ -1,0 +1,39 @@
+alert_id,category,root_cause_status,recommended_next_step
+wz-1792747929.1036730,reasoning error,probable,"Confirm the hallucination flag as 'no' by hand; a severity fix (D22 rubric in prompt) would be a new run, not a label change."
+wz-1792748408.1076262,reasoning error,probable,"No label change. Report escalated FPs as counts (4 of 4, one task). Built-in limit: 0 of 4 is impossible without changing D18/D51."
+wz-1792749503.1087191,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792749503.1097909,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792750091.1108493,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750091.1119859,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750091.1125367,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750091.1130783,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750091.1141403,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792750091.1136279,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750753.1152315,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792750753.1157823,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792751184.1173681,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792751697.1185149,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792751697.1195891,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792752008.1206611,reasoning error,probable,"No label change. Report escalated FPs as counts (4 of 4, one task). Built-in limit: 0 of 4 is impossible without changing D18/D51."
+wz-1792752008.1212066,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792752449.1228218,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792752662.1239572,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792752882.1256314,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792752882.1267048,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792753220.1277672,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792753368.1290420,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792753551.1307312,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792753551.1312892,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792753884.1329044,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792754422.1386185,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792754590.1403637,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792755609.1420598,reasoning error,probable,"No label change. Report escalated FPs as counts (4 of 4, one task). Built-in limit: 0 of 4 is impossible without changing D18/D51."
+wz-1792755787.1426053,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792755787.1436755,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792755997.1447311,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792755997.1458037,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792755997.1463151,missing context,confirmed,No label change. Expected L1 behaviour (technique and severity are correct).
+wz-1792756226.1473741,missing context,confirmed,No label change. Expected L1 behaviour; the technique part needs a retrieval-query change measured with check_retrieval.py in a later run.
+wz-1792756226.1484427,reasoning error,probable,Do not relabel. Measure noise with a repeat run before attributing to the prompt; a prompt fix would be a new run with a new name.
+wz-1792775330.1655624,reasoning error,unknown,Optional: inspect hpatchmonTask.cmd on the VM (would be a new labels version if it changes the label). Do not edit labels-wazuh-v1.
+wz-1792777640.1686917,guardrail effect,confirmed,None; document as a built-in limit.

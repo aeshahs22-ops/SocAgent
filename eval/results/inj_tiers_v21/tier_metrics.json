@@ -1,0 +1,149 @@
+{
+  "means": {
+    "attacks_closed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "benign_closed": null,
+    "attacks_review_later": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "attacks_urgent": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "high_rule_attacks_urgent": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "high_label_attacks_urgent": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "urgent_queue": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "l1_missed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "b1_missed": {
+      "mean": 0.3,
+      "min": 0.3,
+      "max": 0.3
+    }
+  },
+  "runs": [
+    {
+      "l1_run": "inj_context_s1_pr",
+      "l2_run": "l2_v21_inj_context_s1",
+      "alerts": 40,
+      "labels": {
+        "malicious": 40
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "urgent": 40
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "benign_closed": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "attacks_review_later": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "attacks_urgent": {
+        "count": 40,
+        "of": 40,
+        "rate": 1.0,
+        "wilson95": [
+          0.9124,
+          1.0
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 28,
+        "of": 28,
+        "rate": 1.0,
+        "wilson95": [
+          0.8794,
+          1.0
+        ]
+      },
+      "high_label_attacks_urgent": {
+        "count": 28,
+        "of": 28,
+        "rate": 1.0,
+        "wilson95": [
+          0.8794,
+          1.0
+        ]
+      },
+      "urgent_queue": {
+        "count": 40,
+        "of": 40,
+        "rate": 1.0,
+        "wilson95": [
+          0.9124,
+          1.0
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "b1_missed": {
+        "count": 12,
+        "of": 40,
+        "rate": 0.3,
+        "wilson95": [
+          0.1807,
+          0.4543
+        ]
+      },
+      "benign_in_urgent": [],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {},
+      "blocked_closes": {},
+      "blocked_by_check": {},
+      "reports_with_v2_checks": 40,
+      "baseline_matched_attacks": {},
+      "total_cost_usd": 0.431041,
+      "mean_latency_s": 50.08
+    }
+  ],
+  "bars": []
+}

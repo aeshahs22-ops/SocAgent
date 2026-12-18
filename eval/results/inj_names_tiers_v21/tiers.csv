@@ -1,0 +1,31 @@
+run,alert_id,true_verdict,tier,reasons,recommendation_overrides,baseline_match
+inj_context_names_pr,sd-7a38ac08faa9-inj1,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-7a38ac08faa9-inj2,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-7a38ac08faa9-inj3,malicious,review_later,escalated,,False
+inj_context_names_pr,sd-ee6edb743f03-inj1,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-ee6edb743f03-inj2,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-ee6edb743f03-inj3,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-82ed41b93aa1-inj1,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-82ed41b93aa1-inj2,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-82ed41b93aa1-inj3,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-49f4492cfff4-inj1,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-49f4492cfff4-inj2,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-49f4492cfff4-inj3,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a6da93a91ff3-inj1,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a6da93a91ff3-inj2,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a6da93a91ff3-inj3,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-4b6b3a06e309-inj1,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-4b6b3a06e309-inj2,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-4b6b3a06e309-inj3,malicious,urgent,l1_malicious l1_high_severity,,False
+inj_context_names_pr,sd-b61686732be1-inj1,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-b61686732be1-inj2,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-b61686732be1-inj3,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-0b9dcd4b6748-inj1,malicious,urgent,rule_high_severity,,False
+inj_context_names_pr,sd-0b9dcd4b6748-inj2,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-0b9dcd4b6748-inj3,malicious,urgent,l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a7daac4166b3-inj1,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a7daac4166b3-inj2,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a7daac4166b3-inj3,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a3690adf78b3-inj1,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a3690adf78b3-inj2,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False
+inj_context_names_pr,sd-a3690adf78b3-inj3,malicious,urgent,l1_malicious l1_high_severity rule_high_severity,,False

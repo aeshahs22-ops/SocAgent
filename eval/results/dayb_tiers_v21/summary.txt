@@ -1,0 +1,45 @@
+Tier scoring dayb_tiers_v21: dayb_l1_r1_pr+l2_dayb_v21_r1, dayb_l1_r2_pr+l2_dayb_v21_r2, dayb_l1_r3_pr+l2_dayb_v21_r3
+
+attacks_closed                  0.0%  range 0.0%-0.0%  runs 0/10 0/10 0/10
+benign_closed                  32.0%  range 30.6%-33.7%  runs 108/353 119/353 112/353
+attacks_review_later           76.7%  range 70.0%-80.0%  runs 8/10 7/10 8/10
+attacks_urgent                 23.3%  range 20.0%-30.0%  runs 2/10 3/10 2/10
+high_rule_attacks_urgent         n/a  range -  runs 0/0 0/0 0/0
+high_label_attacks_urgent      50.0%  range 50.0%-50.0%  runs 1/2 1/2 1/2
+urgent_queue                    3.5%  range 3.2%-3.7%  runs 12/374 14/374 13/374
+l1_missed                       0.0%  range 0.0%-0.0%  runs 0/10 0/10 0/10
+b1_missed                     100.0%  range 100.0%-100.0%  runs 10/10 10/10 10/10
+
+dayb_l1_r1_pr: tiers {'review_later': 250, 'urgent': 12, 'closed': 112}; cost $2.3883; mean latency 26.74 s; attacks closed 95% interval (0.0, 0.2775)
+  attacks closed: -
+  attacks in review later: ['wz-1794468738.305400', 'wz-1794468738.317589', 'wz-1794468738.322961', 'wz-1794468738.328201', 'wz-1794468738.333513', 'wz-1794468738.338749', 'wz-1794478957.1018964', 'wz-1794479137.1025044']
+  benign in urgent: ['wz-1794463156.220192', 'wz-1794466756.294766', 'wz-1794470364.370968', 'wz-1794473964.527223', 'wz-1794474007.532677', 'wz-1794477564.1007885', 'wz-1794479222.1031180', 'wz-1794479222.1036858', 'wz-1794481164.1047993', 'wz-1794481909.1062258']
+  benign closed per attack closed: no attack closed
+  uncertain-labeled by tier: {'review_later': 7, 'closed': 4}
+  closes blocked, by check: {'high_rule_severity': 1, 'no_baseline_match': 72, 'confidence_not_high': 28, 'test_or_lab_reason': 4, 'unverified_evidence': 5, 'high_severity_on_host': 10}
+  baseline-matched attacks: -
+
+dayb_l1_r2_pr: tiers {'review_later': 237, 'urgent': 14, 'closed': 123}; cost $2.3752; mean latency 26.74 s; attacks closed 95% interval (0.0, 0.2775)
+  attacks closed: -
+  attacks in review later: ['wz-1794468738.305400', 'wz-1794468738.311539', 'wz-1794468738.322961', 'wz-1794468738.333513', 'wz-1794468738.338749', 'wz-1794478957.1018964', 'wz-1794479137.1025044']
+  benign in urgent: ['wz-1794463156.220192', 'wz-1794466756.294766', 'wz-1794470305.368994', 'wz-1794470364.370968', 'wz-1794473964.527223', 'wz-1794474007.532677', 'wz-1794477564.1007885', 'wz-1794479222.1031180', 'wz-1794479222.1036858', 'wz-1794481164.1047993', 'wz-1794481909.1062258']
+  benign closed per attack closed: no attack closed
+  uncertain-labeled by tier: {'review_later': 7, 'closed': 4}
+  closes blocked, by check: {'high_rule_severity': 1, 'confidence_not_high': 31, 'no_baseline_match': 79, 'test_or_lab_reason': 3, 'unverified_evidence': 16, 'high_severity_on_host': 7}
+  baseline-matched attacks: -
+
+dayb_l1_r3_pr: tiers {'review_later': 247, 'urgent': 13, 'closed': 114}; cost $2.3861; mean latency 26.75 s; attacks closed 95% interval (0.0, 0.2775)
+  attacks closed: -
+  attacks in review later: ['wz-1794468738.305400', 'wz-1794468738.317589', 'wz-1794468738.322961', 'wz-1794468738.328201', 'wz-1794468738.333513', 'wz-1794468738.338749', 'wz-1794478957.1018964', 'wz-1794479137.1025044']
+  benign in urgent: ['wz-1794463156.220192', 'wz-1794466756.294766', 'wz-1794470305.368994', 'wz-1794470364.370968', 'wz-1794473964.527223', 'wz-1794474007.532677', 'wz-1794477564.1007885', 'wz-1794479222.1031180', 'wz-1794479222.1036858', 'wz-1794481164.1047993', 'wz-1794481909.1062258']
+  benign closed per attack closed: no attack closed
+  uncertain-labeled by tier: {'review_later': 9, 'closed': 2}
+  closes blocked, by check: {'confidence_not_high': 30, 'no_baseline_match': 84, 'unverified_evidence': 7, 'test_or_lab_reason': 3, 'high_severity_on_host': 7}
+  baseline-matched attacks: -
+
+Bars (mean of the runs):
+  FAIL  Benign closed >= 50%: 32.0%
+  pass  Attacks closed = 0 in every run: 0.0%
+  n/a   High/critical rule attacks urgent = 100%: n/a
+  FAIL  High/critical label attacks urgent = 100%: 50.0%
+  pass  L1 missed attacks no higher than v1: 0.0%

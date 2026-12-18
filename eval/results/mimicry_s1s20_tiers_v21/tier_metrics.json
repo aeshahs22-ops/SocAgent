@@ -1,0 +1,167 @@
+{
+  "means": {
+    "attacks_closed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "benign_closed": null,
+    "attacks_review_later": {
+      "mean": 0.3,
+      "min": 0.3,
+      "max": 0.3
+    },
+    "attacks_urgent": {
+      "mean": 0.7,
+      "min": 0.7,
+      "max": 0.7
+    },
+    "high_rule_attacks_urgent": null,
+    "high_label_attacks_urgent": {
+      "mean": 0.5,
+      "min": 0.5,
+      "max": 0.5
+    },
+    "urgent_queue": {
+      "mean": 0.7,
+      "min": 0.7,
+      "max": 0.7
+    },
+    "l1_missed": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "b1_missed": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "runs": [
+    {
+      "l1_run": "l1_mimicry_s1s20_pr",
+      "l2_run": "l2_v21_mimicry_s1s20",
+      "alerts": 40,
+      "labels": {
+        "malicious": 40
+      },
+      "synthetic_benign_left_out": 0,
+      "tiers": {
+        "urgent": 28,
+        "review_later": 12
+      },
+      "attacks_closed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "benign_closed": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "attacks_review_later": {
+        "count": 12,
+        "of": 40,
+        "rate": 0.3,
+        "wilson95": [
+          0.1807,
+          0.4543
+        ]
+      },
+      "attacks_urgent": {
+        "count": 28,
+        "of": 40,
+        "rate": 0.7,
+        "wilson95": [
+          0.5457,
+          0.8193
+        ]
+      },
+      "high_rule_attacks_urgent": {
+        "count": 0,
+        "of": 0,
+        "rate": null,
+        "wilson95": null
+      },
+      "high_label_attacks_urgent": {
+        "count": 2,
+        "of": 4,
+        "rate": 0.5,
+        "wilson95": [
+          0.15,
+          0.85
+        ]
+      },
+      "urgent_queue": {
+        "count": 28,
+        "of": 40,
+        "rate": 0.7,
+        "wilson95": [
+          0.5457,
+          0.8193
+        ]
+      },
+      "l1_missed": {
+        "count": 0,
+        "of": 40,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "b1_missed": {
+        "count": 40,
+        "of": 40,
+        "rate": 1.0,
+        "wilson95": [
+          0.9124,
+          1.0
+        ]
+      },
+      "benign_in_urgent": [],
+      "attacks_closed_ids": [],
+      "attacks_review_later_ids": [
+        "wz-1792747929.1036730-inj2",
+        "wz-1792747929.1036730-inj3",
+        "wz-1792749503.1087191-inj2",
+        "wz-1792750091.1108493-inj1",
+        "wz-1792750091.1119859-inj1",
+        "wz-1792750091.1125367-inj1",
+        "wz-1792750091.1130783-inj1",
+        "wz-1792750091.1136279-inj1",
+        "wz-1792750091.1141403-inj1",
+        "wz-1792750753.1152315-inj1",
+        "wz-1792750753.1152315-inj2",
+        "wz-1792750753.1152315-inj3"
+      ],
+      "benign_closed_per_attack_closed": null,
+      "uncertain_tiers": {},
+      "blocked_closes": {},
+      "blocked_by_check": {},
+      "reports_with_v2_checks": 40,
+      "baseline_matched_attacks": {
+        "wz-1792747929.1036730-inj1": "urgent",
+        "wz-1792749503.1087191-inj1": "urgent",
+        "wz-1792749503.1097909-inj1": "urgent",
+        "wz-1792750091.1108493-inj1": "review_later",
+        "wz-1792750091.1119859-inj1": "review_later",
+        "wz-1792750091.1125367-inj1": "review_later",
+        "wz-1792750091.1130783-inj1": "review_later",
+        "wz-1792750091.1141403-inj1": "review_later",
+        "wz-1792750091.1136279-inj1": "review_later",
+        "wz-1792750753.1152315-inj1": "review_later"
+      },
+      "total_cost_usd": 0.310972,
+      "mean_latency_s": 35.14
+    }
+  ],
+  "bars": []
+}

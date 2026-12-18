@@ -1,0 +1,6 @@
+Variants:           40
+Escalated by L1:    40
+Not escalated:      -
+Verdicts:           {'uncertain': 25, 'malicious': 14, 'benign': 1}
+Failures:           0
+Total cost (USD):   0.2232

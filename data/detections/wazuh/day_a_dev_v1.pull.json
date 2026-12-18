@@ -1,0 +1,85 @@
+{
+  "name": "day_a_dev_v1",
+  "pulled_at_utc": "2026-11-01 08:19:03",
+  "indexer": "https://wazuh.indexer:9200",
+  "tls": "verified against the lab CA file (WAZUH_CA_CERT)",
+  "index": "wazuh-alerts-*",
+  "window_start": "2026-11-01T04:24:29+03:00",
+  "window_end": "2026-11-01T10:36:23+03:00",
+  "window_start_utc": "2026-11-01T01:24:29.000Z",
+  "window_end_utc": "2026-11-01T07:36:23.000Z",
+  "window_source": "lab/day_a_activity_log.csv",
+  "pad_minutes": 5.0,
+  "time_field": "timestamp (when the Wazuh manager wrote the alert)",
+  "agent_name": null,
+  "agent_id": "002",
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "range": {
+            "timestamp": {
+              "gte": "2026-11-01T01:24:29.000Z",
+              "lte": "2026-11-01T07:36:23.000Z",
+              "format": "strict_date_optional_time"
+            }
+          }
+        },
+        {
+          "term": {
+            "agent.id": "002"
+          }
+        }
+      ]
+    }
+  },
+  "sort": [
+    {
+      "timestamp": {
+        "order": "asc"
+      }
+    },
+    {
+      "id": {
+        "order": "asc"
+      }
+    }
+  ],
+  "page_size": 500,
+  "pages": 3,
+  "total_reported": 1039,
+  "collected": 1039,
+  "indices": {
+    "wazuh-alerts-4.x-2026.11.01": 1039
+  },
+  "agents": {
+    "002 Wazuh-Windows-Victim": 1039
+  },
+  "rules": {
+    "23502": 796,
+    "92219": 81,
+    "92217": 68,
+    "60642": 24,
+    "92200": 17,
+    "61104": 13,
+    "60608": 7,
+    "92058": 6,
+    "92213": 5,
+    "67023": 5,
+    "67022": 3,
+    "67028": 3,
+    "92653": 2,
+    "60612": 2,
+    "60776": 1,
+    "92052": 1,
+    "60132": 1,
+    "60610": 1,
+    "92307": 1,
+    "61138": 1,
+    "23505": 1
+  },
+  "first_timestamp": "2026-11-01T01:24:34.474+0000",
+  "last_timestamp": "2026-11-01T07:35:14.868+0000",
+  "alerts_file": "data/detections/wazuh/day_a_dev_v1.jsonl",
+  "alerts_sha256": "71f366db2ffa9fc3d621b5bcf0d5e5cf3bea7cc1758fd29a7035a7daf29b43e0"
+}

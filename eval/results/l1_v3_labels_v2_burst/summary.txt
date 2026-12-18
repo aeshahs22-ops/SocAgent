@@ -1,0 +1,6 @@
+Source run:         l1_v3_labels_v2
+Rule:               discovery_burst, N=5 distinct discovery commands, trailing 5 min, same host
+Alerts in a burst:  39 (all UnifiedAlerts), 0 in this run
+Escalated:          144 -> 144
+Newly escalated:    0 (malicious 0, benign 0, uncertain 0)
+LLM calls:          0 (usage and cost in decisions are the source run's)

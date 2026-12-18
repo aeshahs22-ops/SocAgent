@@ -1,0 +1,977 @@
+{
+  "data": {
+    "id": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "type": "file",
+    "links": {
+      "self": "https://www.virustotal.com/api/v3/files/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"
+    },
+    "attributes": {
+      "times_submitted": 1170002,
+      "meaningful_name": "eicar.com-10385",
+      "type_tag": "powershell",
+      "last_analysis_stats": {
+        "malicious": 66,
+        "suspicious": 0,
+        "undetected": 2,
+        "harmless": 0,
+        "timeout": 0,
+        "confirmed-timeout": 0,
+        "failure": 0,
+        "type-unsupported": 7
+      },
+      "last_modification_date": 1792190496,
+      "tags": [
+        "known-distributor",
+        "via-tor",
+        "powershell",
+        "detect-debug-environment",
+        "idle",
+        "attachment",
+        "direct-cpu-clock-access",
+        "long-sleeps"
+      ],
+      "first_submission_date": 1148301722,
+      "popular_threat_classification": {
+        "popular_threat_category": [
+          {
+            "value": "virus",
+            "count": 15
+          },
+          {
+            "value": "trojan",
+            "count": 2
+          }
+        ],
+        "suggested_threat_label": "virus.eicar/test",
+        "popular_threat_name": [
+          {
+            "value": "eicar",
+            "count": 60
+          },
+          {
+            "value": "test",
+            "count": 49
+          },
+          {
+            "value": "file",
+            "count": 35
+          }
+        ]
+      },
+      "magika": "POWERSHELL",
+      "total_votes": {
+        "harmless": 2313,
+        "malicious": 422
+      },
+      "saferpickle": {
+        "justification": "Not a pickle file",
+        "classification": "unknown"
+      },
+      "type_description": "Powershell",
+      "last_analysis_results": {
+        "Bkav": {
+          "method": "blacklist",
+          "engine_name": "Bkav",
+          "engine_version": "8.2.40(8338)",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "W32.EicarTest.Trojan"
+        },
+        "Lionic": {
+          "method": "blacklist",
+          "engine_name": "Lionic",
+          "engine_version": "8.16",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Test.File.EICAR.y"
+        },
+        "Elastic": {
+          "method": "blacklist",
+          "engine_name": "Elastic",
+          "engine_version": "4.0.292",
+          "engine_update": "20261001",
+          "category": "malicious",
+          "result": "eicar"
+        },
+        "MicroWorld-eScan": {
+          "method": "blacklist",
+          "engine_name": "MicroWorld-eScan",
+          "engine_version": "14.0.409.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "ClamAV": {
+          "method": "blacklist",
+          "engine_name": "ClamAV",
+          "engine_version": "1.5.4.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar-Test-Signature"
+        },
+        "CMC": {
+          "method": "blacklist",
+          "engine_name": "CMC",
+          "engine_version": "2.4.2022.1",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar.test.file"
+        },
+        "CAT-QuickHeal": {
+          "method": "blacklist",
+          "engine_name": "CAT-QuickHeal",
+          "engine_version": "22.00",
+          "engine_update": "20261015",
+          "category": "malicious",
+          "result": "EICAR.TestFile"
+        },
+        "Skyhigh": {
+          "method": "blacklist",
+          "engine_name": "Skyhigh",
+          "engine_version": "v2021.2.0+4045",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR test file"
+        },
+        "ALYac": {
+          "method": "blacklist",
+          "engine_name": "ALYac",
+          "engine_version": "2.0.0.10",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Misc.Eicar-Test-File"
+        },
+        "Malwarebytes": {
+          "method": "blacklist",
+          "engine_name": "Malwarebytes",
+          "engine_version": "3.1.0.291",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-AV-Test"
+        },
+        "Zillya": {
+          "method": "blacklist",
+          "engine_name": "Zillya",
+          "engine_version": "2.0.0.5710",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR.TestFile"
+        },
+        "Sangfor": {
+          "method": "blacklist",
+          "engine_name": "Sangfor",
+          "engine_version": "2.22.3.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File (not a virus)"
+        },
+        "K7AntiVirus": {
+          "method": "blacklist",
+          "engine_name": "K7AntiVirus",
+          "engine_version": "14.85.61157",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_Test_File"
+        },
+        "BitDefender": {
+          "method": "blacklist",
+          "engine_name": "BitDefender",
+          "engine_version": "7.2",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File (not a virus)"
+        },
+        "K7GW": {
+          "method": "blacklist",
+          "engine_name": "K7GW",
+          "engine_version": "14.85.61157",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_Test_File"
+        },
+        "CrowdStrike": {
+          "method": "blacklist",
+          "engine_name": "CrowdStrike",
+          "engine_version": "1.0",
+          "engine_update": "20230417",
+          "category": "undetected",
+          "result": null
+        },
+        "Arcabit": {
+          "method": "blacklist",
+          "engine_name": "Arcabit",
+          "engine_version": "2025.0.0.23",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File (not a virus)"
+        },
+        "huorong": {
+          "method": "blacklist",
+          "engine_name": "huorong",
+          "engine_version": "1507515:1507515:d76d564:d76d564",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "TEST/AVEngTestFile!EICAR"
+        },
+        "VirIT": {
+          "method": "blacklist",
+          "engine_name": "VirIT",
+          "engine_version": "9.5.1318",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "SymantecMobileInsight": {
+          "method": "blacklist",
+          "engine_name": "SymantecMobileInsight",
+          "engine_version": "2.0",
+          "engine_update": "20260123",
+          "category": "malicious",
+          "result": "ALG:EICAR Test String"
+        },
+        "Symantec": {
+          "method": "blacklist",
+          "engine_name": "Symantec",
+          "engine_version": "1.22.0.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR Test String"
+        },
+        "ESET-NOD32": {
+          "method": "blacklist",
+          "engine_name": "ESET-NOD32",
+          "engine_version": "18.2.18.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar test file"
+        },
+        "Zoner": {
+          "method": "blacklist",
+          "engine_name": "Zoner",
+          "engine_version": "2.2.2.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR.Test.File-NoVirus.250"
+        },
+        "TrendMicro-HouseCall": {
+          "method": "blacklist",
+          "engine_name": "TrendMicro-HouseCall",
+          "engine_version": "24.550.0.1002",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar_test_file"
+        },
+        "Avast": {
+          "method": "blacklist",
+          "engine_name": "Avast",
+          "engine_version": "23.9.8494.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR Test-NOT virus!!!"
+        },
+        "Cynet": {
+          "method": "blacklist",
+          "engine_name": "Cynet",
+          "engine_version": "4.0.3.4",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Malicious (score: 99)"
+        },
+        "Kaspersky": {
+          "method": "blacklist",
+          "engine_name": "Kaspersky",
+          "engine_version": "22.0.1.28",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "Alibaba": {
+          "method": "blacklist",
+          "engine_name": "Alibaba",
+          "engine_version": "0.3.0.5",
+          "engine_update": "20190527",
+          "category": "malicious",
+          "result": "Virus:Win32/EICAR.A"
+        },
+        "NANO-Antivirus": {
+          "method": "blacklist",
+          "engine_name": "NANO-Antivirus",
+          "engine_version": "1.0.170.26895",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Marker.Dos.EICAR-Test-File.dyb"
+        },
+        "SUPERAntiSpyware": {
+          "method": "blacklist",
+          "engine_name": "SUPERAntiSpyware",
+          "engine_version": "5.6.0.1032",
+          "engine_update": "20261014",
+          "category": "malicious",
+          "result": "NotAThreat.EICAR[TestFile]"
+        },
+        "Rising": {
+          "method": "blacklist",
+          "engine_name": "Rising",
+          "engine_version": "25.0.0.28",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Virus.EICARTestFile!1.103DB (CLASSIC)"
+        },
+        "Sophos": {
+          "method": "blacklist",
+          "engine_name": "Sophos",
+          "engine_version": "3.6.2.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-AV-Test"
+        },
+        "F-Secure": {
+          "method": "blacklist",
+          "engine_name": "F-Secure",
+          "engine_version": "18.10.1547.307",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_Test_File"
+        },
+        "DrWeb": {
+          "method": "blacklist",
+          "engine_name": "DrWeb",
+          "engine_version": "7.0.76.8280",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR Test File (NOT a Virus!)"
+        },
+        "VIPRE": {
+          "method": "blacklist",
+          "engine_name": "VIPRE",
+          "engine_version": "6.0.0.35",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File (not a virus)"
+        },
+        "TrendMicro": {
+          "method": "blacklist",
+          "engine_name": "TrendMicro",
+          "engine_version": "24.550.0.1002",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar_test_file"
+        },
+        "McAfeeD": {
+          "method": "blacklist",
+          "engine_name": "McAfeeD",
+          "engine_version": "1.2.0.16534",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "WPS!EICAR"
+        },
+        "CTX": {
+          "method": "blacklist",
+          "engine_name": "CTX",
+          "engine_version": "2024.8.29.1",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "txt.virus.eicar"
+        },
+        "Emsisoft": {
+          "method": "blacklist",
+          "engine_name": "Emsisoft",
+          "engine_version": "2024.8.0.61147",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File (A)"
+        },
+        "Ikarus": {
+          "method": "blacklist",
+          "engine_name": "Ikarus",
+          "engine_version": "6.5.4.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "GData": {
+          "method": "blacklist",
+          "engine_name": "GData",
+          "engine_version": "GD:27.46378AVA:64.32081",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_TEST_FILE"
+        },
+        "Jiangmin": {
+          "method": "blacklist",
+          "engine_name": "Jiangmin",
+          "engine_version": "16.0.100",
+          "engine_update": "20261015",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "Webroot": {
+          "method": "blacklist",
+          "engine_name": "Webroot",
+          "engine_version": "1.9.0.8",
+          "engine_update": "20250227",
+          "category": "malicious",
+          "result": "W32.Eicar.Testvirus.Gen"
+        },
+        "Google": {
+          "method": "blacklist",
+          "engine_name": "Google",
+          "engine_version": "1792180879",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Detected"
+        },
+        "Avira": {
+          "method": "blacklist",
+          "engine_name": "Avira",
+          "engine_version": "8.3.3.24",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar-Test-Signature"
+        },
+        "Antiy-AVL": {
+          "method": "blacklist",
+          "engine_name": "Antiy-AVL",
+          "engine_version": "3.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "TestFile/Win32.EICAR"
+        },
+        "Kingsoft": {
+          "method": "blacklist",
+          "engine_name": "Kingsoft",
+          "engine_version": "None",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Test.eicar.aa"
+        },
+        "Gridinsoft": {
+          "method": "blacklist",
+          "engine_name": "Gridinsoft",
+          "engine_version": "1.0.257.174",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Trojan.U.EICAR_Test_File.dd"
+        },
+        "Xcitium": {
+          "method": "blacklist",
+          "engine_name": "Xcitium",
+          "engine_version": "39039",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Malware@#2975xfk8s2pq1"
+        },
+        "Microsoft": {
+          "method": "blacklist",
+          "engine_name": "Microsoft",
+          "engine_version": "1.26090",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Virus:DOS/EICAR_Test_File"
+        },
+        "ViRobot": {
+          "method": "blacklist",
+          "engine_name": "ViRobot",
+          "engine_version": "2026-10-17.00",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-test"
+        },
+        "ZoneAlarm": {
+          "method": "blacklist",
+          "engine_name": "ZoneAlarm",
+          "engine_version": "6.28-119761885",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-AV-Test"
+        },
+        "Avast-Mobile": {
+          "method": "blacklist",
+          "engine_name": "Avast-Mobile",
+          "engine_version": "261016-02",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Eicar"
+        },
+        "Varist": {
+          "method": "blacklist",
+          "engine_name": "Varist",
+          "engine_version": "6.6.1.3",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_Test_File"
+        },
+        "AhnLab-V3": {
+          "method": "blacklist",
+          "engine_name": "AhnLab-V3",
+          "engine_version": "3.30.2.10713",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "Virus/EICAR_Test_File"
+        },
+        "Acronis": {
+          "method": "blacklist",
+          "engine_name": "Acronis",
+          "engine_version": "1.2.0.121",
+          "engine_update": "20240328",
+          "category": "undetected",
+          "result": null
+        },
+        "VBA32": {
+          "method": "blacklist",
+          "engine_name": "VBA32",
+          "engine_version": "5.7.1",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "TACHYON": {
+          "method": "blacklist",
+          "engine_name": "TACHYON",
+          "engine_version": "2026-10-16.02",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-Test-File"
+        },
+        "APEX": {
+          "method": "blacklist",
+          "engine_name": "APEX",
+          "engine_version": "6.831",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR Anti-Virus Test File"
+        },
+        "Tencent": {
+          "method": "blacklist",
+          "engine_name": "Tencent",
+          "engine_version": "1.0.0.1",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR.TEST.NOT-A-VIRUS"
+        },
+        "Yandex": {
+          "method": "blacklist",
+          "engine_name": "Yandex",
+          "engine_version": "5.5.2.24",
+          "engine_update": "20261015",
+          "category": "malicious",
+          "result": "EICAR_test_file"
+        },
+        "TrellixENS": {
+          "method": "blacklist",
+          "engine_name": "TrellixENS",
+          "engine_version": "6.0.6.653",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR test file"
+        },
+        "SentinelOne": {
+          "method": "blacklist",
+          "engine_name": "SentinelOne",
+          "engine_version": "7.8.0.2",
+          "engine_update": "20260924",
+          "category": "malicious",
+          "result": "Static AI - Malicious COM"
+        },
+        "MaxSecure": {
+          "method": "blacklist",
+          "engine_name": "MaxSecure",
+          "engine_version": "1.0.0.1",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "VIRUS.EICAR.TEST"
+        },
+        "Fortinet": {
+          "method": "blacklist",
+          "engine_name": "Fortinet",
+          "engine_version": "7.0.48.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR_TEST_FILE"
+        },
+        "AVG": {
+          "method": "blacklist",
+          "engine_name": "AVG",
+          "engine_version": "23.9.8494.0",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR Test-NOT virus!!!"
+        },
+        "Panda": {
+          "method": "blacklist",
+          "engine_name": "Panda",
+          "engine_version": "4.6.4.2",
+          "engine_update": "20261016",
+          "category": "malicious",
+          "result": "EICAR-AV-TEST-FILE"
+        },
+        "alibabacloud": {
+          "method": "blacklist",
+          "engine_name": "alibabacloud",
+          "engine_version": "2.2.0",
+          "engine_update": "20250321",
+          "category": "malicious",
+          "result": "Engtest:Multi/Eicar"
+        },
+        "BitDefenderFalx": {
+          "method": "blacklist",
+          "engine_name": "BitDefenderFalx",
+          "engine_version": "2.0.936",
+          "engine_update": "20260903",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "DeepInstinct": {
+          "method": "blacklist",
+          "engine_name": "DeepInstinct",
+          "engine_version": "5.0.0.8",
+          "engine_update": "20260614",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "tehtris": {
+          "method": "blacklist",
+          "engine_name": "tehtris",
+          "engine_version": null,
+          "engine_update": "20261016",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "Trapmine": {
+          "method": "blacklist",
+          "engine_name": "Trapmine",
+          "engine_version": "4.0.16.0",
+          "engine_update": "20260921",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "Paloalto": {
+          "method": "blacklist",
+          "engine_name": "Paloalto",
+          "engine_version": "0.9.0.1003",
+          "engine_update": "20261016",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "Cylance": {
+          "method": "blacklist",
+          "engine_name": "Cylance",
+          "engine_version": "3.0.0.0",
+          "engine_update": "20260924",
+          "category": "type-unsupported",
+          "result": null
+        },
+        "Trustlook": {
+          "method": "blacklist",
+          "engine_name": "Trustlook",
+          "engine_version": "1.0",
+          "engine_update": "20261016",
+          "category": "type-unsupported",
+          "result": null
+        }
+      },
+      "crowdsourced_ids_results": [
+        {
+          "rule_category": "protocol-command-decode",
+          "alert_severity": "low",
+          "rule_msg": "(tcp) experimental TCP options found",
+          "rule_id": "116:58",
+          "rule_source": "Snort registered user ruleset",
+          "rule_url": "https://www.snort.org/downloads/#rule-downloads",
+          "rule_raw": "alert ( gid:116; sid:58; rev:2; msg:\"(tcp) experimental TCP options found\"; metadata: policy max-detect-ips drop, rule-type decode; classtype:protocol-command-decode;)",
+          "alert_context": [
+            {
+              "src_ip": "8.8.8.8",
+              "src_port": 53
+            }
+          ]
+        }
+      ],
+      "tlsh": "T141A022003B0EEE2BA20B00200032E8B00808020E2CE00A3820A020B8C83308803EC228",
+      "last_submission_date": 1792190463,
+      "sigma_analysis_summary": {
+        "Sigma Integrated Rule Set (GitHub)": {
+          "high": 0,
+          "medium": 0,
+          "critical": 0,
+          "low": 1
+        }
+      },
+      "crowdsourced_yara_results": [
+        {
+          "ruleset_id": "0019ab4291",
+          "rule_name": "malw_eicar",
+          "ruleset_name": "MALW_Eicar",
+          "description": "Rule to detect the EICAR pattern",
+          "author": "Marc Rivero | McAfee ATR Team",
+          "match_date": 1792190496,
+          "ruleset_version": "0019ab4291|fc51a3fe3b450838614a5a5aa327c6bd8689cbb2",
+          "source": "https://github.com/advanced-threat-research/Yara-Rules"
+        },
+        {
+          "ruleset_id": "015dce072d",
+          "rule_name": "Multi_EICAR_ac8f42d6",
+          "ruleset_name": "Multi_EICAR",
+          "author": "Elastic Security",
+          "match_date": 1792190496,
+          "ruleset_version": "015dce072d|195c9611ddb90db599d7ffc1a9b0e8c45688007d",
+          "source": "https://github.com/elastic/protections-artifacts"
+        },
+        {
+          "ruleset_id": "000720c1f3",
+          "rule_name": "SUSP_Just_EICAR",
+          "ruleset_name": "gen_suspicious_strings",
+          "description": "Just an EICAR test file - this is boring but users asked for it",
+          "author": "Florian Roth (Nextron Systems)",
+          "match_date": 1792190496,
+          "ruleset_version": "000720c1f3|fcd62734f98eab177e4970751fd1cc901bc8654e",
+          "source": "https://github.com/Neo23x0/signature-base"
+        }
+      ],
+      "type_tags": [
+        "source",
+        "powershell",
+        "ps",
+        "ps1"
+      ],
+      "crowdsourced_ids_stats": {
+        "high": 0,
+        "medium": 0,
+        "low": 1,
+        "info": 0
+      },
+      "filecondis": {
+        "raw_md5": "bcf2bafa8b4e580d7c0f48b4c698f596",
+        "dhash": "9300009100008090"
+      },
+      "known_distributors": {
+        "distributors": [
+          "OffSec Services Limited"
+        ],
+        "filenames": [
+          "eicar.com"
+        ],
+        "products": [
+          "Kali Linux Purple",
+          "Kali Linux for Apple Silicon",
+          "Kali Linux",
+          "Kali Linux Nethunter",
+          "BlackArch Linux",
+          "Kali Linux ISO 64-bit"
+        ],
+        "data_sources": [
+          "National Software Reference Library (NSRL)"
+        ]
+      },
+      "antiy_info": "Trojan/Generic.ASBOL.2A",
+      "type_extension": "ps1",
+      "sha1": "3395856ce81f2b7382dee72602f798b642f14140",
+      "md5": "44d88612fea8a8f36de82e1278abb02f",
+      "first_seen_itw_date": 1339694174,
+      "sigma_analysis_results": [
+        {
+          "match_context": [
+            {
+              "values": {
+                "EventID": "4672",
+                "PrivilegeList": "SeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege\r\n\t\t\tSeDelegateSessionUserImpersonatePrivilege",
+                "SubjectUserName": "SYSTEM",
+                "SubjectLogonId": "999",
+                "SubjectUserSid": "S-1-5-18",
+                "SubjectDomainName": "NT AUTHORITY"
+              }
+            },
+            {
+              "values": {
+                "EventID": "4672",
+                "PrivilegeList": "SeAssignPrimaryTokenPrivilege\r\n\t\t\tSeTcbPrivilege\r\n\t\t\tSeSecurityPrivilege\r\n\t\t\tSeTakeOwnershipPrivilege\r\n\t\t\tSeLoadDriverPrivilege\r\n\t\t\tSeBackupPrivilege\r\n\t\t\tSeRestorePrivilege\r\n\t\t\tSeDebugPrivilege\r\n\t\t\tSeAuditPrivilege\r\n\t\t\tSeSystemEnvironmentPrivilege\r\n\t\t\tSeImpersonatePrivilege",
+                "SubjectUserName": "SYSTEM",
+                "SubjectLogonId": "999",
+                "SubjectUserSid": "S-1-5-18",
+                "SubjectDomainName": "NT AUTHORITY"
+              }
+            }
+          ],
+          "rule_level": "low",
+          "rule_description": "Detects logon with \"Special groups\" and \"Special Privileges\" can be thought of as Administrator groups or privileges.",
+          "rule_source": "Sigma Integrated Rule Set (GitHub)",
+          "rule_title": "User with Privileges Logon",
+          "rule_id": "8919a871f4a52b7af785fab44b4665ab6a3637e6ebeeac0288df8a5012a48be2",
+          "rule_author": "frack113"
+        }
+      ],
+      "sandbox_verdicts": {
+        "Zenbox": {
+          "category": "malicious",
+          "malware_classification": [
+            "MALWARE",
+            "TROJAN"
+          ],
+          "sandbox_name": "Zenbox",
+          "malware_names": [
+            "EICAR"
+          ],
+          "confidence": 56
+        },
+        "Lastline": {
+          "category": "malicious",
+          "sandbox_name": "Lastline",
+          "malware_classification": [
+            "MALWARE",
+            "TROJAN"
+          ]
+        },
+        "OS X Sandbox": {
+          "category": "malicious",
+          "confidence": 52,
+          "sandbox_name": "OS X Sandbox",
+          "malware_classification": [
+            "MALWARE",
+            "TROJAN",
+            "EVADER"
+          ],
+          "malware_names": [
+            "EICAR"
+          ]
+        },
+        "Yomi Hunter": {
+          "category": "harmless",
+          "malware_classification": [
+            "CLEAN"
+          ],
+          "sandbox_name": "Yomi Hunter"
+        }
+      },
+      "magic": "EICAR virus test files",
+      "reputation": 3801,
+      "trid": [
+        {
+          "file_type": "EICAR antivirus test file",
+          "probability": 100.0
+        }
+      ],
+      "unique_sources": 3557,
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+      "names": [
+        "eicar.com-10385",
+        "arquivo.txt",
+        "eicar.com",
+        "eicar.com-6016",
+        "eicar.com-1374",
+        "eicar.com-45693",
+        "eicar.com-36888",
+        "eicar.com-32345",
+        "eicar.com-28176",
+        "eicar.com-23729",
+        "eicar.com-19521",
+        "eicar.com zip",
+        "eicar.com-15220",
+        "eicar.com-10935",
+        "eicar.com-6539",
+        "eicar.com-1910",
+        "eicar.com-46266",
+        "eicar.txt",
+        "eicar.com-42067",
+        "eicar.com-33447",
+        "GTA9.exe",
+        "eicar.com.txt",
+        "eicar.com-29082",
+        "eicar.com-24759",
+        "eicar.com-20482",
+        "eicar.com-16138",
+        "eicar_test.txt",
+        "eicar.com-11936",
+        "eicar.com-7490",
+        "eicar.com-2917",
+        "eicar.com-47126",
+        "eicar.com-42915",
+        "eicar.com-38617",
+        "Virus Total Demo File.txt",
+        "eicar.com-34321",
+        "eicar.com-29941",
+        "eicar.com-25759",
+        "eicar.com-21342",
+        "EICAR.txt",
+        "eicar.com-17122",
+        "false.vbs",
+        "eicar.com-12394",
+        "eicar.com-7619",
+        "upload",
+        "eicar.com-47276",
+        "false.com",
+        "eicar.com-42882",
+        "pizdec.bat",
+        "eicar.com-37884",
+        "eicar.com-33210",
+        "test2.txt",
+        "eicar.com-28780",
+        "eicar.com-24589",
+        "test.txt",
+        "eicar.com-15951",
+        "eicar.com-11615",
+        "eicar.com-7334",
+        "eicar.com-2567",
+        "eicar.com-47061",
+        "eicar.com-42674",
+        "eicar.com-38465",
+        "eicar.com-34123",
+        "eicar.com-29832",
+        "eicar.com-25077",
+        "eicar.com.txt.jpg",
+        "edgescan.com",
+        "eicar.com-8751",
+        "eicar.com-4351",
+        "eicar.com-48420",
+        "eicar.com-44146",
+        "eicar.com-39784",
+        "eicar.com-35621",
+        "eicar.com-31195",
+        "test.EICAR",
+        "eicar.com-26979",
+        "edgescan_zip.zip",
+        "eicar.com-22646",
+        "eicar.com-18371",
+        "eicar.com-14011",
+        "eicar.com-4663",
+        "eicar.com-48826",
+        "eicar.com-44493",
+        "\u041d\u043e\u0432\u044b\u0439 \u0442\u0435\u043a\u0441\u0442\u043e\u0432\u044b\u0439 \u0434\u043e\u043a\u0443\u043c\u0435\u043d\u0442.txt",
+        "eicar.com-40254",
+        "test",
+        "eicar.com-26389",
+        "eicar.com-17555",
+        "AHHHHHHHHHHHHHHHHH.txt",
+        "eicar.com-13185",
+        "eicar.com-8085",
+        "eicar.com-3520",
+        "eicar.com-47744",
+        "eicar.com-42006",
+        "text.txt",
+        "eicar.com-37555",
+        "muestra_eicar.txt",
+        "edgescan.com.png",
+        "eicar.com-33175",
+        "eicar.com-28968",
+        "eicar.com-23766"
+      ],
+      "last_analysis_date": 1792190463,
+      "sigma_analysis_stats": {
+        "high": 0,
+        "medium": 0,
+        "critical": 0,
+        "low": 1
+      },
+      "ssdeep": "3:a+JraNvsgzsVqSwHq9:tJuOgzsko",
+      "size": 68,
+      "crowdsourced_ai_results": [
+        {
+          "source": "palm",
+          "category": "code_insight",
+          "analysis": "EICAR is a test string used to detect and test antivirus software. It's like a \"dummy virus\" that triggers an antivirus engine to react, demonstrating its ability to identify and neutralize threats.\nHere's the key:\nIt's NOT a real virus: EICAR is harmless and cannot infect your computer.\nIt's a standardized test: Almost all antivirus programs are designed to recognize EICAR as a potential threat, ensuring they're working properly.\n",
+          "verdict": "",
+          "id": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f-file-palm"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Files whose SHA-256 is recorded in eval/results/*/config.json or in reports/.
+# They are stored byte for byte (no line-ending conversion), so the recorded hashes
+# match on Windows, macOS and Linux. Do not edit these files.
+eval/labels_v2.csv -text
+eval/labels_wazuh.csv -text
+eval/labels_wazuh_final_test.csv -text
+eval/injection/payloads.json -text
+eval/injection/payloads_names.json -text
+data/detections/wazuh/*.pull.json -text
+lab/final_test_activity_log_nov18_nov21_nov26.csv -text

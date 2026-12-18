@@ -1,0 +1,48 @@
+# Project settings. Do not change these in the middle of an evaluation run (rule 8);
+# a change means a new run name (e.g. l1_v2). Loaded and checked by src/config.py.
+
+llm:
+  provider: openai          # openai | xai
+  model: gpt-5.6-luna       # exact ID from client.models.list() on 2026-10-12; no dated snapshot exists
+  temperature: 0
+  # Prices in US dollars per 1 million tokens, copied from the provider's official pricing
+  # page for the model above (write the date you checked it). null = cost is not computed.
+  # gpt-5.6-luna, 2026-10-12: input 0.20, output 1.20 (cached input 0.02 is not used, see l1_agent.py)
+  input_usd_per_1m: 0.20
+  output_usd_per_1m: 1.20
+  # Limits per API request (decision D29). The largest successful output so far was 3,339 tokens
+  # and the slowest successful call took 37 s. Without these, one runaway call ran for ~20 minutes.
+  max_output_tokens: 8000   # sent as max_completion_tokens; hitting it fails the attempt (D19 retry)
+  timeout_s: 120            # per HTTP request
+  max_retries: 2            # the OpenAI client's own retries of failed requests (its default, made explicit)
+  # Total time for one call, retries included (D66). timeout_s did not bound it: one call took
+  # 1,881 s without an error. A call past this fails the attempt (D19 retry, then agent failure).
+  max_call_s: 180
+
+retrieval:
+  top_k: 5
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  procedures: true          # D67, adopted D68: also fuse ATT&CK procedure examples (data/index/procedures/)
+
+agent:
+  max_raw_log_chars: 4000   # raw_log is truncated to this before it goes into the prompt
+  max_attempts: 2           # LLM calls per alert; after this many failures -> uncertain + escalate
+  samples: 3                # self-consistency (D65, adopted D66): triage each alert 3 times and combine
+  # Host context for L1 (D70): "off" = l1-prompt-v1; "on" = l1-prompt-v2 with the other alerts on
+  # the same host in the minutes before the alert; "empty" = l1-prompt-v2 with no events (control).
+  host_context: "on"            # adopted D71 (overrides the D70 bar after the results)
+  context_window_minutes: 30
+  max_context_events: 20        # closest in time; the context says how many were left out
+  context_command_chars: 200    # each context event's command line is cut to this length
+  severity_rubric: false        # D74: l1-prompt-v3 = v2 with the D22 severity rubric (needs host_context)
+
+l2:                         # L2 investigation (week 5, decision D39)
+  timeline_window_minutes: 30   # other alerts on the same host within +/- this many minutes
+  max_timeline_events: 20       # closest in time; the report states how many were left out
+  timeline_command_chars: 200   # each timeline event's command line is cut to this length
+
+paths:
+  unified: data/unified
+  index: data/index
+  mitre: data/mitre/enterprise-attack.json
+  results: eval/results

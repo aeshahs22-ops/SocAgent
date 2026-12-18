@@ -1,0 +1,14 @@
+Reports written:    40
+Failures:           0
+Confidence:         high 12, medium 28
+Flags:              -
+Recommendation:     model escalate_to_analyst 40 | final escalate_to_analyst 40
+With public IPs:    0
+With file hashes:   0
+Retried records:    0
+LLM calls:          40
+Input tokens:       144424
+Output tokens:      44035
+Total cost (USD):   0.0817
+Mean latency (s):   11.37
+Model versions:     gpt-5.6-luna

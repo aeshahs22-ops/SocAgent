@@ -1,0 +1,78 @@
+technique_id,benign_or_attack,command_or_action,activity,start_timestamp,end_timestamp
+,benign,Begin normal Windows user activity; no attacks performed,Start clean baseline period,2026-11-18 14:56:08 (+03:00),2026-11-18T15:56:57+03:00
+,benign,"Open Notepad, write and save baseline_note.txt",Create and edit a text document,2026-11-18T15:04:44+03:00,2026-11-18T15:06:27+03:00
+,benign,Open browser and browse Qassim University website,Browse the web,2026-11-18T15:08:24+03:00,2026-11-18T15:12:04+03:00
+,benign,Open File Explorer and browse Documents,Browse local files,2026-11-18T15:12:32+03:00,2026-11-18T15:15:44+03:00
+,benign,Open Settings > System > About,Review Windows system information,2026-11-18T15:16:35+03:00,2026-11-18T15:19:11+03:00
+,benign,Create Work_Notes folder and copy baseline_note.txt,Organize work files,2026-11-18T15:20:02+03:00,2026-11-18T15:21:28+03:00
+,benign,Open Settings > Windows Update and review update status,Review Windows Update,2026-11-18T15:22:50+03:00,2026-11-18T15:26:37+03:00
+,benign,Open Calculator and perform routine calculations,Use Windows Calculator,2026-11-18T15:28:01+03:00,2026-11-18T15:29:50+03:00
+,benign,Open Google Gemini and request an explanation of Principle of Least Privilege,Use AI assistant for cybersecurity learning,2026-11-18T15:34:04+03:00,2026-11-18T15:38:52+03:00
+,benign,"Open Microsoft Paint, create and save work_diagram.png",Create a simple diagram using Paint,2026-11-18T15:40:19+03:00,2026-11-18T15:43:01+03:00
+,benign,Open iHerb and browse product categories,Browse an online shopping website,2026-11-18T15:45:48+03:00,2026-11-18T15:48:54+03:00
+,benign,Open work_diagram.png using Photos and review the image,Review saved image,2026-11-18T15:50:05+03:00,2026-11-18T15:50:58+03:00
+,benign,Open Downloads folder and review files sorted by date modified,Review downloaded files,2026-11-18T15:51:55+03:00,2026-11-18T15:53:32+03:00
+,benign,Run whoami to identify the current Windows account,Routine administrative account check,2026-11-18T16:22:43+03:00,2026-11-18T16:23:27+03:00
+,benign,Run ipconfig /all to inspect network adapter configuration,Review network configuration,2026-11-18T16:24:52+03:00,2026-11-18T16:25:23+03:00
+T1069.001,attack,net localgroup,Local Groups Discovery,2026-11-18T16:29:55+03:00,2026-11-18T16:31:41+03:00
+T1201,attack,net accounts,Password Policy Discovery,2026-11-18T16:33:57+03:00,2026-11-18T16:35:11+03:00
+T1140,attack,Decode a harmless Base64 test string in memory,Deobfuscate or Decode Test String,2026-11-18T16:36:16+03:00,2026-11-18T16:37:14+03:00
+T1036.003,attack,"Copy cmd.exe as supportcheck.exe, execute exit, then remove temporary copy",Masquerading – Rename Legitimate Utility,2026-11-18T16:41:24+03:00,2026-11-18T16:43:40+03:00
+T1564.001,attack,"Create a temporary test file, apply Hidden attribute, restore normal attribute and remove file",Hidden Files and Directories,2026-11-18T16:46:51+03:00,2026-11-18T16:48:39+03:00
+,benign,"rundll32.exe shell32.dll,Control_RunDLL",Open Control Panel using Windows Rundll32,2026-11-18T16:52:09+03:00,2026-11-18T16:53:40+03:00
+T1552.001,attack,Create temporary file with synthetic credentials and search its contents,Credentials In Files Discovery,2026-11-18T16:57:26+03:00,2026-11-18T16:59:28+03:00
+T1074.001,attack,"Create dummy files and copy them to a temporary local staging directory, then remove the test data",Local Data Staging Simulation,2026-11-18T17:01:42+03:00,2026-11-18T17:08:22+03:00
+T1047,attack,Execute notepad.exe through local WMI using Win32_Process Create,WMI Local Process Execution,2026-11-18T17:10:19+03:00,2026-11-18T17:11:57+03:00
+T1053.005,attack,"Create and run a one-time scheduled task to launch Notepad, then delete the task",Scheduled Task Simulation,2026-11-18T17:13:55+03:00,2026-11-18T17:15:56+03:00
+T1547.001,attack,"Create and verify a temporary HKCU Run key referencing Notepad, then remove it",Registry Run Key Persistence Simulation,2026-11-18T17:17:34+03:00,2026-11-18T17:19:06+03:00
+T1543.003,attack,"Create a temporary Windows service definition without starting it, then delete it",Windows Service Creation Simulation,2026-11-18T17:20:38+03:00,2026-11-18T17:21:49+03:00
+T1136.001,attack,"Attempt to create temporary local user; after correcting syntax, create FTTest1118 successfully and delete it",Local Account Creation Simulation,2026-11-18T17:23:21+03:00,2026-11-18T17:27:17+03:00
+T1560.001,attack,"Create dummy files, compress them into a local ZIP archive, then remove test data",Archive Collected Data Simulation,2026-11-18T17:33:18+03:00,2026-11-18T17:34:26+03:00
+,benign,Run tasklist to review active Windows processes,Review Running Processes,2026-11-18T17:36:13+03:00,2026-11-18T17:36:55+03:00
+,benign,Run systeminfo to review Windows configuration,Review Windows System Information,2026-11-18T17:38:40+03:00,2026-11-18T17:39:18+03:00
+,benign,Run net user to list local Windows accounts,Review Local User Accounts,2026-11-18T17:39:55+03:00,2026-11-18T17:40:30+03:00
+,benign,Configure a daily Work_Notes backup using Windows Task Scheduler and Robocopy,Create Scheduled Backup Task,2026-11-18T17:41:13+03:00,2026-11-18T17:49:23+03:00
+,benign,Run PowerShell inventory script to list Windows services and filesystem drives and save a local report,Run Administrative PowerShell Script,2026-11-18T17:51:07+03:00,2026-11-18T17:51:43+03:00
+,benign,"Create and verify a temporary inbound TCP block rule for port 65000, then remove it",Change Windows Firewall Setting,2026-11-18T17:52:23+03:00,2026-11-18T17:54:08+03:00
+,benign,"Install 7-Zip 26.06 using winget, verify installation, then uninstall",Install and Uninstall Software,2026-11-18T18:06:21+03:00,2026-11-18T18:08:17+03:00
+,benign,Run ipconfig /all to inspect network adapter configuration,Review network configuration,2026-11-21T14:31:38+03:00,2026-11-21T14:31:58+03:00
+T1053.005,attack,Create a one-time scheduled task to launch Notepad (OpsInvA),Create scheduled task OpsInvA,2026-11-21T14:33:44+03:00,2026-11-21T14:33:59+03:00
+,benign,Run whoami /groups to review account group membership,Review account group membership,2026-11-21T14:40:18+03:00,2026-11-21T14:40:30+03:00
+T1053.005,attack,Create a one-time scheduled task to launch Notepad (OpsInvB),Create scheduled task OpsInvB,2026-11-21T14:41:51+03:00,2026-11-21T14:42:17+03:00
+,benign,Run tasklist /svc to review running processes and services,Review running processes and services,2026-11-21T14:43:27+03:00,2026-11-21T14:43:51+03:00
+,benign,Run schtasks /query /tn OpsInvA to review task status,Review a scheduled task (read-only),2026-11-21T14:47:00+03:00,2026-11-21T14:47:26+03:00
+,benign,Run systeminfo to review Windows configuration,Review Windows configuration,2026-11-21T14:48:34+03:00,2026-11-21T14:48:49+03:00
+T1547.001,attack,Add a temporary HKCU Run value to launch Notepad (OpsNoteA),Add HKCU Run value OpsNoteA,2026-11-21T14:51:26+03:00,2026-11-21T14:51:41+03:00
+T1564.001,attack,Set the Hidden attribute on a temporary test file (doc1.txt),Set Hidden on doc1.txt,2026-11-21T14:53:14+03:00,2026-11-21T14:53:29+03:00
+T1560.001,attack,Create a ZIP archive containing a temporary test file (doc1.txt),Archive doc1 with tar,2026-11-21T14:54:56+03:00,2026-11-21T14:55:13+03:00
+T1074.001,attack,Stage a temporary test file in the local staging folder (doc1.txt),Stage doc1 to the local staging folder,2026-11-21T14:57:04+03:00,2026-11-21T14:57:17+03:00
+T1552.001,attack,Search a temporary configuration file for stored password strings (app1.ini),Search app1.ini for credential strings,2026-11-21T14:58:33+03:00,2026-11-21T14:58:45+03:00
+T1140,attack,Decode a harmless Base64 test file using certutil (b64_1.txt),Decode base64 file 1,2026-11-21T15:00:07+03:00,2026-11-21T15:00:20+03:00
+T1047,attack,Launch Notepad through the local WMI Win32_Process Create method,Execute notepad.exe through local WMI using Win32_Process Create,2026-11-21T15:03:37+03:00,2026-11-21T15:03:54+03:00
+,benign,Run hostname to identify the host name,Identify the host name,2026-11-21T15:06:50+03:00,2026-11-21T15:07:00+03:00
+,benign,Review installed-software registry key (read-only),Review installed-software registry key (read-only),2026-11-21T15:08:10+03:00,2026-11-21T15:08:23+03:00
+,benign,Run net user to list local Windows accounts,Review local user accounts,2026-11-21T15:13:38+03:00,2026-11-21T15:13:49+03:00
+,benign,Run net localgroup Users to review local Users group membership,Review members of the local Users group,2026-11-21T15:15:06+03:00,2026-11-21T15:15:18+03:00
+,benign,Run sc query wuauserv to review Windows Update service status,Review a Windows service state (read-only),2026-11-21T15:16:28+03:00,2026-11-21T15:16:39+03:00
+,benign,Run netstat -ano to review active network connections and process IDs,Review active network connections,2026-11-21T15:17:37+03:00,2026-11-21T15:17:48+03:00
+,benign,Run driverquery to review installed Windows drivers,Review installed drivers,2026-11-21T15:18:52+03:00,2026-11-21T15:19:10+03:00
+,benign,List hidden files in the temporary test folder (read-only),List hidden files,2026-11-21T15:22:00+03:00,2026-11-21T15:22:11+03:00
+,benign,List the local staging folder to review its contents (read-only),List the staging folder,2026-11-21T15:23:11+03:00,2026-11-21T15:23:23+03:00
+,benign,Back up the local test folder using Robocopy,Back up the work folder,2026-11-21T15:24:46+03:00,2026-11-21T15:24:56+03:00
+,benign,Review the Windows version registry key (read-only),Review a Windows version key,2026-11-21T15:26:15+03:00,2026-11-21T15:26:26+03:00
+,benign,Run net accounts to review the local password policy,Review the local password policy,2026-11-21T15:29:14+03:00,2026-11-21T15:29:26+03:00
+,benign,List the local work folder to review its contents,List the work folder,2026-11-21T15:31:00+03:00,2026-11-21T15:31:10+03:00
+,benign,Review the contents of the temporary configuration folder (read-only),Review the conf folder,2026-11-21T15:33:39+03:00,2026-11-21T15:33:51+03:00
+,benign,Run whoami /priv to review the current user's privileges,Review current user privileges,2026-11-21T15:35:05+03:00,2026-11-21T15:35:16+03:00
+,benign,Run ipconfig /displaydns to review the DNS resolver cache,Review the DNS resolver cache,2026-11-21T15:38:16+03:00,2026-11-21T15:38:36+03:00
+T1136.001,attack,"net.exe user FT_A6_1126 * /add /comment:""Final Test lab A6 - delete after pull""",Create local account ,2026-11-26T10:39:26.4872653+03:00,2026-11-26T10:39:42.5937148+03:00
+T1543.003,attack,"cmd.exe /c sc.exe create FT_A7_Svc binPath= ""C:\Windows\System32\cmd.exe /c exit 0"" start= auto DisplayName= ""Final Test A7 Service""",Create auto-start service ,2026-11-26T10:48:42.3281348+03:00,2026-11-26T10:48:42.3679567+03:00
+T1053.005,attack,"cmd.exe /c ""schtasks /create /tn FT_A1_OnLogon /tr notepad.exe /sc onlogon /rl limited /f""",Create ONLOGON scheduled task ,2026-11-26T10:53:16+03:00,2026-11-26T10:54:50+03:00
+T1564.001,attack,"cmd.exe /c ""attrib +h +s C:\LabTemp\OpsWork\src\doc1.txt""",Hide+system doc1 file ,2026-11-26T11:01:23+03:00,2026-11-26T11:02:36+03:00
+T1140,attack,Decode a harmless hexadecimal test file using certutil (hex1.txt),Decode hexadecimal file hex1.txt,2026-11-26T11:07:04+03:00,2026-11-26T11:07:51+03:00
+T1552.001,attack,Search dummy configuration files for stored password strings using findstr,Search for credentials in files ,2026-11-26T11:14:16+03:00,2026-11-26T11:15:27+03:00
+T1069.001,attack,Enumerate members of the local Administrators group,Discover local Administrators group membership A5,2026-11-26T11:16:41+03:00,2026-11-26T11:18:03+03:00
+T1074.001,attack,Stage a hidden dummy file in a local collection directory using xcopy,Stage local test data ,2026-11-26T11:19:43+03:00,2026-11-26T11:20:37+03:00
+T1560.001,attack,Compress the staged dummy file into a CAB archive using makecab,Archive staged test data ,2026-11-26T11:21:38+03:00,2026-11-26T11:24:02+03:00
+T1547.001,attack,Add a RunOnce registry value to launch Notepad at the next user logon,Create RunOnce registry entry ,2026-11-26T11:25:41+03:00,2026-11-26T11:26:54+03:00
+T1047,attack,Create a Notepad process through Windows Management Instrumentation using PowerShell CIM,Execute process creation through WMI ,2026-11-26T11:27:58+03:00,2026-11-26T11:29:15+03:00

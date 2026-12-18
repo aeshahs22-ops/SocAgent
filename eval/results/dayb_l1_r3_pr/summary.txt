@@ -1,0 +1,5 @@
+Source run:         dayb_l1_r3
+Rule:               process_needs_l2 (process-rule-v1): an alert with a process command line is escalated
+Escalated:          248 -> 260
+Newly escalated:    12 {'benign': 11, 'malicious': 1}
+LLM calls:          0 (usage and cost in decisions are the source run's)

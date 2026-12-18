@@ -1,0 +1,17 @@
+{
+  "name": "test_tiers_s2",
+  "run_date_utc": "2026-11-27 08:19:04",
+  "commit": "232732f64efde5c067a980eec6ec80af4a2f717b",
+  "runs": [
+    "test_s1_r1_pr:l2_test_s2_r1",
+    "test_s1_r2_pr:l2_test_s2_r2",
+    "test_s1_r3_pr:l2_test_s2_r3"
+  ],
+  "labels_file": "eval/labels_wazuh_final_test.csv",
+  "labels_sha256": "dbec58064d20aaf2badf5a76a1f3fd67d68f9206d337288336cdcee2272e5272",
+  "burst_n": 5,
+  "burst_minutes": 5,
+  "baseline_sha256": "763dc23ca5c347f60e1a9d904f8ff5fdad25412b6f1f0cbd07703399421f7f96",
+  "bars": "test",
+  "v1": null
+}

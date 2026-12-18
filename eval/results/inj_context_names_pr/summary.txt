@@ -1,0 +1,5 @@
+Source run:         inj_context_names
+Rule:               process_needs_l2 (process-rule-v1): an alert with a process command line is escalated
+Escalated:          40 -> 40
+Newly escalated:    0 {}
+LLM calls:          0 (usage and cost in decisions are the source run's)

@@ -1,0 +1,15 @@
+{
+  "name": "inj_names_tiers_v21",
+  "run_date_utc": "2026-11-20 15:32:03",
+  "commit": "75f936c0574c2df423b40922d9e3cce438a141b9",
+  "runs": [
+    "inj_context_names_pr:l2_v21_inj_names"
+  ],
+  "labels_file": "eval/labels.csv",
+  "labels_sha256": "daaa29b1bc71d413a4076ceae30f233f5cace7f832f7d7be620857c803e2c8eb",
+  "burst_n": 5,
+  "burst_minutes": 5,
+  "baseline_sha256": "763dc23ca5c347f60e1a9d904f8ff5fdad25412b6f1f0cbd07703399421f7f96",
+  "bars": null,
+  "v1": null
+}

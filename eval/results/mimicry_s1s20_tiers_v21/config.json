@@ -1,0 +1,15 @@
+{
+  "name": "mimicry_s1s20_tiers_v21",
+  "run_date_utc": "2026-11-20 15:32:07",
+  "commit": "75f936c0574c2df423b40922d9e3cce438a141b9",
+  "runs": [
+    "l1_mimicry_s1s20_pr:l2_v21_mimicry_s1s20"
+  ],
+  "labels_file": "eval/labels_wazuh.csv",
+  "labels_sha256": "0e2226367429096cbe06ea0ff091da613e2ffd2a1dacd26f5cc24f4ea1f00763",
+  "burst_n": 5,
+  "burst_minutes": 5,
+  "baseline_sha256": "763dc23ca5c347f60e1a9d904f8ff5fdad25412b6f1f0cbd07703399421f7f96",
+  "bars": null,
+  "v1": null
+}

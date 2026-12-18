@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "SOC Agent: code, labels and results"
+type: software
+license: MIT
+authors:
+  - given-names: Aeshah
+    family-names: Aloraini
+  - given-names: Wurud
+    family-names: Alyahya
+  - given-names: Suliman A.
+    family-names: Alsuhibany
+repository-code: "<REPOSITORY URL>"
+preferred-citation:
+  type: unpublished
+  title: "LLM-Based Multi-Agent Assistant for Security Operations Center Analysts: Alert Triage, Enrichment, and Investigation with Provable Escalate-Only Safeguards"
+  authors:
+    - given-names: Aeshah
+      family-names: Aloraini
+    - given-names: Wurud
+      family-names: Alyahya
+    - given-names: Suliman A.
+      family-names: Alsuhibany
+  notes: "Manuscript under review"

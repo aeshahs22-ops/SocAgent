@@ -1,0 +1,78 @@
+# Secrets (never commit real keys; .env.example is the template)
+.env
+
+# Raw data and generated indexes (rule 6). Keep the folders, ignore their contents.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/SOURCES.md
+data/index/*
+!data/index/.gitkeep
+
+# ATT&CK bundle (53 MB); download with scripts/download_attack.py (pinned and checksum-verified)
+data/mitre/*
+!data/mitre/.gitkeep
+
+# Sigma rules are a separate git clone; record its commit in data/raw/SOURCES.md
+data/sigma/
+
+# Third-party binaries (Chainsaw); version recorded in data/detections/RUN_INFO.md. Root only: src/tools/ is code
+/tools/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Detection output contains full raw events; regenerate with scripts/make_alerts.py
+data/detections/*.jsonl
+data/detections/evtx/
+# Wazuh alerts pulled from the lab Indexer (full raw events); <name>.pull.json (counts, no event values) is committed (D54)
+data/detections/wazuh/*.jsonl
+data/detections/wazuh/*.part
+# Any alert file anywhere under data/ (a copy outside the paths above was once committed by mistake)
+data/**/*.jsonl
+
+# Unified alerts contain full raw events; only the manifest (no raw data) is committed
+data/unified/*
+!data/unified/.gitkeep
+!data/unified/MANIFEST.csv
+!data/unified/MANIFEST_evtx.csv
+!data/unified/MANIFEST_wazuh.csv
+
+# Working sheets used to pick and label alerts; only eval/labels.csv is ground truth
+eval/review_sheet.xlsx
+eval/review_sheet.csv
+# Wazuh label review sheets quote command lines of the lab alerts (D56); eval/labels_wazuh.csv is committed
+eval/wazuh_correlation.csv
+
+# Full L1 decisions quote raw event values (evidence); only config, summary and the slim CSV are committed (D24)
+eval/results/*/decisions.jsonl
+# Full L2 reports quote raw alert values (timeline command lines, evidence); same rule (D40)
+eval/results/*/reports.jsonl
+# L2 review reading file; quotes raw alert values (D43)
+eval/results/*/l2_review.md
+
+# Local manual-review reading file; quotes raw alert text
+eval/results/l1_v1/review_10.md
+
+# Local password-protected archives for sharing data; never committed
+data/share/
+
+# Third-party datasets cloned for held-out evaluation; source and commit recorded in reports/decisions.md
+data/external/
+
+# Excel review sheets for labels; they hold labeler edits and alert summaries (D34)
+eval/review/
+
+# Enrichment lookups (AbuseIPDB, VirusTotal); results for indicators taken from alert data (D37)
+data/cache/
+
+# Baseline-mimicry sets hold alert values (D80); built locally by scripts/mimicry.py
+data/mimicry/
